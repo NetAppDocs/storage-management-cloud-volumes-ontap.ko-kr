@@ -8317,8 +8317,6 @@
   <block id="4bec940f8e5547f4d7ea2a53ec902c6a" category="paragraph">콘솔에서 콘솔 에이전트를 생성할 때, 에이전트용 IAM 역할과 프로필을 생성하거나 사용자가 제공하는 역할을 사용합니다. 이 역할에는 에이전트가 AWS 리소스를 관리할 수 있도록 하는 권한이 포함됩니다. 에이전트에 필요한 새로운 권한이 추가될 때마다 역할을 최신 상태로 유지하십시오. <block ref="7f447941d99d36030500c16d428fc2ff" category="inline-link-macro-rx"></block>.</block>
   <block id="4eedc010909cbd7fa3cbf5efdb1be4b6" category="paragraph">Cloud Volumes ONTAP 시스템을 생성할 준비가 되지 않았다면 언제든지 시스템 페이지로 돌아가서 시스템을 생성할 수 있습니다.</block>
   <block id="3cc38715797be469f39edd81c803bf02" category="section-title">2026년 11월 17일</block>
-  <block id="444d7501b3cc1feab5560e903adad61c" category="section-title">2026년 11월 16일</block>
-  <block id="f2a895f791fcea8f719f85e864d53ea6" category="paragraph">&lt;stdin&gt; - include::_whatsnew/2026-11-16.adoc[]에서 해결되지 않은 지시문</block>
   <block id="4e1d849ec7cd4b242a9a758a2e86fe1c" category="sidebar">AWS Marketplace의 독립형 제품 목록을 사용하여 Cloud Volumes ONTAP 배포</block>
   <block id="d2091e7366ce9b63a9a82bdd7bb6c641" category="sidebar">Azure 유지 관리 중 HA 쌍에 대한 중단 방지</block>
   <block id="464804aa8527c7a5675dd4c8d2b5f2b5" category="paragraph"><block ref="70563190697b86d4b7fef9663334a2c7" category="inline-link-rx"></block> <block ref="2d3a44ea7e8ca99b971ec5f419723d79" category="inline-link-rx"></block></block>
@@ -8330,4 +8328,8 @@
   <block id="db78a7e96024e9eef010b9cf7fb53251" category="paragraph">NetApp Backup and Recovery 등 다른 데이터 서비스를 사용하려면 독립형 제품 외에 NIS 제품에도 가입해야 합니다.</block>
   <block id="19345556c6e896fcd174b552b92e5c53" category="list-text">NetApp Intelligent Service(NIS) 상품에 대한 연간 또는 PAYGO 옵션을 찾아 선택하십시오.</block>
   <block id="bc2dc85706f0ec1cefd21d3f849eb1e9" category="section-title">2026년 11월 18일</block>
+  <block id="5a910ff91567ebb4e0ae85635837c5a8" category="doc">Azure에서 덴마크 동부 및 인도 남중부 지역에 대한 지원</block>
+  <block id="b9433802e6e744b5cc84b87da127cf0e" category="paragraph">이제 Azure의 덴마크 동부(denmarkeast) 및 인도 남중부(indiasouthcentral) 지역에 Cloud Volumes ONTAP 9.12.1 GA 이상 버전을 배포할 수 있습니다. 지원되는 배포 유형은 다음과 같습니다.</block>
+  <block id="893f7f9c4326ccc9db9efcafead22429" category="list-text">영역 중복 스토리지(ZRS)를 사용한 다중 가용성 영역의 고가용성(HA) - 인도 남중부 지역에만 해당</block>
+  <block id="1d13d5e4cee76a1ac900dd9c56640ddb" category="section-title">2026년 11월 24일</block>
 </blocks>
