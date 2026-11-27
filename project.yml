@@ -283,6 +283,8 @@ sidebar:
         url: "/task-manage-node-licenses.html"
       - title: 노드 기반 라이센스 변환
         url: "/task-convert-node-capacity.html"
+      - title: NIS 구독을 AWS의 독립형 구독으로 변환
+        url: "/task-convert-nis-nsl.html"
     - title: 선불 시스템 등록
       url: "/task-registering.html"
     - title: 시스템 중지 및 시작

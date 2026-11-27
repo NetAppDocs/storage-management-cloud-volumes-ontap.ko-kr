@@ -4,7 +4,7 @@ permalink: task-change-route-tables.html
 keywords: route tables, update route tables, modify route tables, change route table 
 summary: 여러 AWS 가용성 영역에 배포된 HA 쌍에 대한 플로팅 IP 주소에 대한 경로를 포함하는 AWS 경로 테이블을 수정할 수 있습니다.  AWS에서 새로운 NFS 또는 CIFS 클라이언트가 HA 쌍에 액세스해야 하는 경우 이 작업을 수행할 수 있습니다. 
 ---
-= 여러 AWS AZ에서 Cloud Volumes ONTAP HA 쌍에 대한 경로 테이블 수정
+= Cloud Volumes ONTAP HA 쌍에 대한 AWS 라우팅 테이블 수정
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

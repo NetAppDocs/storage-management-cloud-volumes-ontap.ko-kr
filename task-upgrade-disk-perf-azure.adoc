@@ -4,7 +4,7 @@ permalink: task-upgrade-disk-perf-azure.html
 keywords: azure, premium ssd v2, Premium SSDv2, performance parameters, cloud volumes ontap 
 summary: Azure의 Premium SSD v2 디스크에서 성능 매개변수를 구성합니다. 
 ---
-= Azure Cloud Volumes ONTAP 에서 프리미엄 SSD 디스크의 성능 계층을 변경합니다.
+= Azure의 Cloud Volumes ONTAP에 대한 Premium SSD 디스크 성능 계층을 변경합니다.
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

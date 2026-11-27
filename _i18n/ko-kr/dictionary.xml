@@ -236,7 +236,6 @@
   <block id="7d831c8a95d6f1d0ec777a6a3624c915" category="paragraph">대상 Cloud Volumes ONTAP 시스템이 Elastic Volumes를 지원하는 경우 대상 볼륨은 Elastic Volumes가 활성화된 집계에 배치됩니다(gp3 또는 io1 디스크를 선택하는 경우).</block>
   <block id="40f78d193b858589ad7df4dd4ce61ad6" category="inline-link">데이터 복제를 설정하는 방법을 알아보세요</block>
   <block id="335f4b4c3f32d7fd5ea619fa6dbe4204" category="summary">Cloud Volumes ONTAP 이미지 다이제스트 파일 도구를 사용하여 내보낸 VHD 파일 서명을 확인하는 방법을 알아봅니다.</block>
-  <block id="367721c6da74417e71470676fd55bfec" category="doc">Cloud Volumes ONTAP 에 대한 Azure 마켓플레이스 이미지 서명 확인</block>
   <block id="58b845122330da91119b6688c036350d" category="paragraph">Azure 이미지 검증 프로세스는 VHD 파일의 시작 부분에서 1MB, 끝 부분에서 512바이트를 제거한 다음 해시 함수를 적용하여 다이제스트 파일을 생성합니다.  서명 절차를 일치시키기 위해 해싱에는 _sha256_이 사용됩니다.</block>
   <block id="f98e4b86cca760be2447f72ea72c4f88" category="section-title">파일 서명 검증 워크플로 요약</block>
   <block id="9454f651ecd65349c0f152b92965f048" category="paragraph">다음은 파일 서명 검증 워크플로 프로세스에 대한 개요입니다.</block>
@@ -351,7 +350,6 @@
   <block id="394af58b8754c06314d43b854dc5006f" category="inline-link">이 FAQ</block>
   <block id="9c89822027b6c9736a75d3187c897d4d" category="admonition">2021년 12월 3일부터 NetApp NSS 계정에 대한 자격 증명을 등록하는 새로운 방법론으로 전환했습니다. 자세한 내용은 다음을 참조하세요. <block ref="e276cbae6a7bedd32258cb1ce27fb2ac" category="inline-link-rx"></block> .  NSS 계정에서 이전 자격 증명 세트를 사용하는 경우 계정을 새 자격 증명으로 업데이트해야 합니다.</block>
   <block id="dfd4955ec9706a8b05865bd0aa3ab14f" category="summary">콜드 데이터를 저비용 객체 스토리지로 자동 계층화하여 스토리지 비용을 절감하세요.</block>
-  <block id="84fbe7f88bb3a63bec3ffcbda024a860" category="doc">AWS, Azure 또는 Google Cloud에서 Cloud Volumes ONTAP 사용한 데이터 계층화에 대해 알아보세요.</block>
   <block id="c1b0fccfdff9ac3307a1dde73fefce36" category="paragraph">비활성 데이터를 저비용 객체 스토리지로 자동 계층화하여 스토리지 비용을 절감하세요.  활성 데이터는 고성능 SSD 또는 HDD에 보관되고, 비활성 데이터는 저비용 개체 스토리지에 계층화됩니다.  이를 통해 기본 저장소의 공간을 확보하고 보조 저장소의 크기를 줄일 수 있습니다.</block>
   <block id="4a399275f88e7ce2505e96b9b7f521b9" category="inline-image-macro">이는 핫 데이터가 EBS 스토리지로 이동하고 비활성 데이터가 S3 스토리지로 이동하는 것을 보여주는 개념적 이미지입니다.</block>
   <block id="3d3b4afad1ee8976c0e2861a36e95c05" category="paragraph"><block ref="3d3b4afad1ee8976c0e2861a36e95c05" category="inline-image-macro-rx" type="image"></block></block>
@@ -460,7 +458,6 @@
   <block id="6cf1e7fdb6b5707c27a7b71fe6c8c463" category="paragraph">NetApp Console 에서 볼륨을 생성할 때 스토리지 효율성 설정 선택을 건너뛰거나 볼륨을 생성한 다음<block ref="41233aab48d70287f1bbc60d78ce6eab" category="inline-link-rx"></block> .</block>
   <block id="444f10b28a63ab25d9664d0647602d07" category="list-text">Cloud Volumes ONTAP 에서는 재부팅 후 캐시 재가동이 지원되지 않습니다.</block>
   <block id="01277cd6d5e8d9a803f07b849cedae4b" category="summary">Google Cloud 이미지 파일 서명 파일을 확인합니다.</block>
-  <block id="25706862d682c182f521566815ee29c5" category="doc">Cloud Volumes ONTAP 에서 Google Cloud 이미지가 검증되는 방식을 알아보세요.</block>
   <block id="248cdc66c441a6612309f6e2ce80a63c" category="inline-link">NSS</block>
   <block id="2a57c4c48ac4fed7319e97ba358228fe" category="paragraph">Google Cloud 이미지 검증은 향상된 NetApp 보안 요구 사항을 준수합니다.  이 작업을 위해 특별히 생성된 개인 키를 사용하여 이미지에 서명하는 방식으로 이미지를 생성하는 스크립트가 변경되었습니다.  Google Cloud 이미지의 무결성은 다음을 통해 다운로드할 수 있는 서명된 다이제스트 및 Google Cloud 공개 인증서를 사용하여 확인할 수 있습니다.<block ref="4af4717946461f54169780875a3b5a98" category="inline-link-rx"></block> 특정 릴리스에 대한.</block>
   <block id="5745e537e1e3a11e00e50f67820a46a1" category="admonition">Google Cloud 이미지 검증은 Cloud Volumes ONTAP 소프트웨어 버전 9.13.0 이상에서 지원됩니다.</block>
@@ -1195,7 +1192,6 @@
   <block id="9c6c0a63729c2c1bc8388b9ccd4e4155" category="inline-link-macro">SVM 재해 복구에 대해 자세히 알아보세요</block>
   <block id="5dc0415d3b98038c9ac4667c27633958" category="paragraph"><block ref="9ef9838740c8c73e2e54c1615ffa6adb" category="inline-link-macro-rx"></block> .</block>
   <block id="04e85b8818646c50c9da467d9aca4c77" category="summary">NetApp Console IP 주소, 넷마스크, 경로 등 Cloud Volumes ONTAP 의 네트워킹 구성 요소를 설정합니다.  아웃바운드 인터넷 접속이 가능한지, 충분한 개인 IP 주소가 사용 가능한지, 올바른 연결이 설정되어 있는지 등을 확인해야 합니다.</block>
-  <block id="bdb9f0bd802608490113cecb46963491" category="doc">Cloud Volumes ONTAP 에 대한 AWS 네트워킹 설정</block>
   <block id="a1a264e616e24563d4b8f8b5795ea403" category="section-title">일반 요구 사항</block>
   <block id="48a88a6a697e4dc4a6da4cec716d1400" category="paragraph">AWS에서 다음 요구 사항을 충족했는지 확인하세요.</block>
   <block id="5908bdfb58aef23bebf7df36d49b9dfb" category="section-title">Cloud Volumes ONTAP 노드에 대한 아웃바운드 인터넷 액세스</block>
@@ -1736,7 +1732,6 @@
   <block id="0de55206c94834c678768dfaf359fb98" category="list-text">9.5 P6</block>
   <block id="556696d309aaf81ce29c6a76f8f8a503" category="list-text">HA 쌍</block>
   <block id="1b636e5dd7d104ae9efd572a823a9227" category="summary">VPC 서비스 제어를 사용하여 Google 환경을 잠그기로 선택하는 경우 NetApp Console 과 Cloud Volumes ONTAP Google API와 상호 작용하는 방식과 Cloud Volumes ONTAP 배포하기 위해 서비스 매개변수를 구성하는 방법을 이해해야 합니다.</block>
-  <block id="03b6a8927e57dee9e13ce3e743433f8c" category="doc">Google Cloud에 Cloud Volumes ONTAP 배포하기 위한 VPC 서비스 제어 설정</block>
   <block id="a7b34a1b61cc62dbb7e5736e41d0dbca" category="paragraph">VPC 서비스 제어를 사용하여 Google Cloud 환경을 잠그기로 선택하는 경우 NetApp Console 과 Cloud Volumes ONTAP Google Cloud API와 상호 작용하는 방식과 Console과 Cloud Volumes ONTAP 배포하기 위해 서비스 경계를 ​​구성하는 방법을 이해해야 합니다.</block>
   <block id="51864fc98a7ac79ddec9d933162b734b" category="inline-link">Google Cloud VPC 서비스 제어에 대해 자세히 알아보세요</block>
   <block id="1ea7fcd26fa8ab32a75247310351f611" category="paragraph">VPC 서비스 제어를 사용하면 신뢰할 수 있는 경계 외부에서 Google 관리 서비스에 대한 액세스를 제어하고, 신뢰할 수 없는 위치에서의 데이터 액세스를 차단하고, 승인되지 않은 데이터 전송 위험을 완화할 수 있습니다.<block ref="a3874a083385bdd3c92e9cffcd9eea61" category="inline-link-rx"></block> .</block>
@@ -1758,7 +1753,6 @@
   <block id="31650362bb5570c134790bda1b06b52f" category="section-title">탈출 규칙</block>
   <block id="e2ce7d2096788db9d57f4e33f9d09c47" category="admonition">위에 설명된 프로젝트 번호는 NetApp 에서 콘솔 에이전트와 Cloud Volumes ONTAP 의 이미지를 저장하는 데 사용되는 프로젝트 _netapp-cloudmanager_입니다.</block>
   <block id="e77931c1eab4b02e332e8adcfabae636" category="summary">Cloud Volumes ONTAP 시스템에서 한 번 쓰고 여러 번 읽을 수 있는(WORM) 파일의 변조 방지 스냅샷 사본을 만들고 특정 보존 기간 동안 수정되지 않은 형태로 스냅샷을 보관할 수 있습니다.</block>
-  <block id="d22f5ca5f04b85906e5c03f0a8f0354d" category="doc">Cloud Volumes ONTAP 에서 WORM 파일의 변조 방지 스냅샷 복사본을 만듭니다.</block>
   <block id="6e6590dbc5a26f05df18072791d9b8ef" category="paragraph">Cloud Volumes ONTAP 시스템에서 한 번 쓰고 여러 번 읽을 수 있는(WORM) 파일의 변조 방지 스냅샷 사본을 만들고 특정 보존 기간 동안 수정되지 않은 형태로 스냅샷을 보관할 수 있습니다.  이 기능은 SnapLock 기술을 기반으로 하며, 데이터 보호 및 규정 준수를 한층 더 강화합니다.</block>
   <block id="135b308ed83c53f1516b7c754566d1c4" category="paragraph-title">시작하기 전에</block>
   <block id="7301ea4031b8cc11bedbfe33aa4223f7" category="inline-link">ONTAP 설명서: SnapLock 구성</block>
@@ -1770,7 +1764,6 @@
   <block id="2e936d789afa6c8e13ad633d0aa9fc21" category="list-text">스냅샷을 편집해야 하는 경우 보존 기간을 수정할 수 있습니다.  자세한 내용은 다음을 참조하세요.<block ref="ae33c2fccf15e81f09562d7040255f90" category="inline-link-rx"></block> .</block>
   <block id="1e130656f520fa6c2ea0d619d4efcc6b" category="admonition">스냅샷 사본은 특정 보존 기간 동안 보호되지만, Cloud Volumes ONTAP 의 WORM 스토리지는 "신뢰할 수 있는 스토리지 관리자" 모델에서 작동하므로 클러스터 관리자가 소스 볼륨을 삭제할 수 있습니다.  또한 신뢰할 수 있는 클라우드 관리자는 클라우드 스토리지 리소스를 조작하여 WORM 데이터를 삭제할 수 있습니다.</block>
   <block id="5ac123f6eee32c0fe88eeab92338a1a4" category="summary">FlexCache 볼륨은 원본 또는 소스 볼륨에서 NFS 읽기 데이터를 캐시하는 저장 볼륨입니다.  캐시된 데이터를 이어서 읽으면 해당 데이터에 더 빨리 액세스할 수 있습니다.</block>
-  <block id="816ad715f74514ea0e194c106b673bf0" category="doc">Cloud Volumes ONTAP 시스템에서 FlexCache 볼륨을 사용하여 데이터 액세스 가속화</block>
   <block id="4255b526fdaa2217071759cd5d05e981" category="paragraph">FlexCache 볼륨은 원본(또는 소스) 볼륨에서 SMB 및 NFS 읽기 데이터를 캐시하는 스토리지 볼륨입니다.  캐시된 데이터를 이어서 읽으면 해당 데이터에 더 빨리 액세스할 수 있습니다.</block>
   <block id="90c624683582774042156c98858d14dc" category="paragraph">FlexCache 볼륨을 사용하면 데이터 액세스 속도를 높이거나 액세스 빈도가 높은 볼륨의 트래픽을 오프로드할 수 있습니다.  FlexCache 볼륨은 특히 클라이언트가 동일한 데이터에 반복적으로 액세스해야 할 때 성능을 개선하는 데 도움이 됩니다. 원본 볼륨에 액세스하지 않고도 데이터를 직접 제공할 수 있기 때문입니다.  FlexCache 볼륨은 읽기 작업이 많은 시스템 작업 부하에 적합합니다.</block>
   <block id="06156010b52bde259c58b15866491a02" category="paragraph">ONTAP CLI 또는 ONTAP 시스템 관리자를 사용하여 FlexCache 볼륨을 생성하고 관리할 수도 있습니다.</block>
@@ -2079,7 +2072,6 @@
   <block id="cde648cfec6a9f1a0f5bbf7f5083336a" category="inline-image-macro">비밀번호 설정 작업이 포함된 시스템에서 사용 가능한 메뉴를 보여주는 스크린샷입니다.</block>
   <block id="d1c167c796401c671e613bfcd1fbf5bb" category="paragraph"><block ref="d1c167c796401c671e613bfcd1fbf5bb" category="inline-image-macro-rx" type="image"></block></block>
   <block id="4760896a3351a42c072a61eb664108e5" category="summary">여러 AWS 가용성 영역에 배포된 HA 쌍에 대한 플로팅 IP 주소에 대한 경로를 포함하는 AWS 경로 테이블을 수정할 수 있습니다.  AWS에서 새로운 NFS 또는 CIFS 클라이언트가 HA 쌍에 액세스해야 하는 경우 이 작업을 수행할 수 있습니다.</block>
-  <block id="82bd762491ef3ae271a0ea595966e322" category="doc">여러 AWS AZ에서 Cloud Volumes ONTAP HA 쌍에 대한 경로 테이블 수정</block>
   <block id="89cac051c93d21ebf3a23db9a240bbd1" category="paragraph">여러 AWS 가용성 영역(AZ)에 배포된 HA 쌍에 대한 플로팅 IP 주소에 대한 경로를 포함하는 AWS 경로 테이블을 수정할 수 있습니다.  AWS에서 새로운 NFS 또는 CIFS 클라이언트가 HA 쌍에 액세스해야 하는 경우 이 작업을 수행할 수 있습니다.</block>
   <block id="f683ba2cef6e0a0394df839a0cab354d" category="paragraph">NetApp Console AWS 요청을 보내 경로 테이블을 수정합니다.</block>
   <block id="c8448275713faf6fe02a71468ed251d8" category="summary">이벤트 관리 시스템은 ONTAP 시스템에서 발생하는 이벤트에 대한 정보를 수집하고 표시합니다.  이벤트 알림을 받으려면 특정 이벤트 심각도에 대한 이벤트 대상지와 이벤트 경로를 설정할 수 있습니다.</block>
@@ -2088,8 +2080,6 @@
   <block id="abf596ebbf2c64b882e111278a49b1e5" category="inline-link">ONTAP 문서: EMS 구성 개요</block>
   <block id="f0bf9f15eadaf8491da2934af661a352" category="paragraph">CLI를 사용하여 EMS를 구성할 수 있습니다.  지침은 다음을 참조하세요.<block ref="f10f254becd5d3115751852411e7271e" category="inline-link-rx"></block> .</block>
   <block id="4803d974c37e8a3895fbff420f579823" category="summary">Cloud Volumes ONTAP 연결된 스토리지 계정에 연결하기 위해 Azure Private Link를 사용합니다.  필요한 경우 Azure Private Links를 비활성화하고 대신 서비스 엔드포인트를 사용할 수 있습니다.</block>
-  <block id="ce61224c44993a5d74a14a814d63a141" category="doc">AWS 단일 AZ에서 Cloud Volumes ONTAP HA 쌍에 대한 배치 그룹 생성 구성</block>
-  <block id="40e4e6d3852024f0e6a0da75b4eb51d7" category="paragraph">AWS 단일 가용성 영역(AZ)에 있는 Cloud Volumes ONTAP 고가용성(HA) 배포는 배치 그룹 생성에 실패하면 실패하고 롤백될 수 있습니다.  Cloud Volumes ONTAP 노드와 중재자 인스턴스를 사용할 수 없는 경우 배치 그룹 생성도 실패하고 배포가 롤백됩니다.  이를 방지하려면 배치 그룹 생성에 실패하더라도 배포가 완료되도록 구성을 수정할 수 있습니다.</block>
   <block id="d184531e79cb1894504e475c084ea277" category="paragraph">롤백 프로세스를 우회하면 Cloud Volumes ONTAP 배포 프로세스가 성공적으로 완료되고 배치 그룹 생성이 완료되지 않았음을 알립니다.</block>
   <block id="4428c2751564925c131f0738abf616d4" category="list-text">SSH를 사용하여 NetApp Console 에이전트 호스트에 연결하고 로그인합니다.</block>
   <block id="686735252f557ef703d19ff54b0dfe6f" category="list-text">로 이동<block ref="678ffe0122c1675f1a5ee93c014ea09c" prefix=" " category="inline-code"></block> .</block>
@@ -2644,7 +2634,6 @@
   <block id="de8cf25f68f35d1a6c91688973a7593e" category="list-text">*저장소 및 WORM에 대한 보안 통신*: Azure 저장소 계정에 HTTPS 연결을 사용할지 여부를 선택하고, 필요한 경우 WORM(한 번 쓰고 여러 번 읽기) 저장소를 활성화합니다.</block>
   <block id="0ec7765f187d305178d2d75bad995495" category="paragraph">HTTPS 연결은 Cloud Volumes ONTAP 9.7 HA 쌍에서 Azure 페이지 Blob 스토리지 계정으로 이루어집니다.  이 옵션을 활성화하면 쓰기 성능에 영향을 줄 수 있습니다.  시스템을 만든 후에는 설정을 변경할 수 없습니다.</block>
   <block id="15cbb1f16ecbbcee7df3dcd252b9d2ef" category="paragraph">데이터 계층화가 활성화된 경우 WORM을 활성화할 수 없습니다.</block>
-  <block id="815c7816169ce0181021470fc851ad75" category="doc">Cloud Volumes ONTAP 시스템에 Azure Private Link 또는 서비스 엔드포인트 사용</block>
   <block id="2b1c9102679901ba714fbfa4b28c648e" category="paragraph">기본적으로 NetApp Console Cloud Volumes ONTAP 과 연결된 스토리지 계정 간의 연결을 위해 Azure Private Link를 활성화합니다.  Azure Private Link는 Azure의 엔드포인트 간 연결을 보호하고 성능 이점을 제공합니다.</block>
   <block id="c9a73222b35c741b31b116efb4cefa73" category="paragraph">필요한 경우 Azure Private Link 대신 서비스 엔드포인트를 사용하도록 Cloud Volumes ONTAP 구성할 수 있습니다.</block>
   <block id="9cf2167303974f50e4d2fe6433413949" category="paragraph">두 구성 모두에서 콘솔은 항상 Cloud Volumes ONTAP 과 스토리지 계정 간 연결에 대한 네트워크 액세스를 제한합니다.  네트워크 액세스는 Cloud Volumes ONTAP 배포된 VNet과 콘솔 에이전트가 배포된 VNet으로 제한됩니다.</block>
@@ -2694,12 +2683,10 @@
   <block id="fccc9b1aa20f1188588a2827e62fa40a" category="list-text">다음 디렉토리로 이동합니다: /opt/application/netapp/cloudmanager/docker_occm/data</block>
   <block id="fa7b604cc90feece6d71e8400213710f" category="list-text">다음 매개변수와 값을 추가하여 app.conf를 편집합니다.</block>
   <block id="d8fe61fe121132ae71b6616d52f15f56" category="summary">Cloud Volumes ONTAP 외부 키 관리자를 사용하여 NetApp 볼륨 암호화(NVE)와 NetApp 집계 암호화(NAE)를 모두 지원합니다.  외부 키 관리자를 설정하면 NVE와 NAE가 기본적으로 활성화됩니다.</block>
-  <block id="3f8a964f1b4371b109b271e17740eb42" category="doc">NetApp 암호화 솔루션을 사용하여 Cloud Volumes ONTAP 에서 볼륨 암호화</block>
   <block id="9472acffdb6a585b24d4317169bbc868" category="inline-link-macro">이러한 암호화 솔루션에 대해 자세히 알아보세요</block>
   <block id="401a8aaa330fe64d45395192c047e1ed" category="paragraph">Cloud Volumes ONTAP NetApp Volume Encryption(NVE)과 NetApp Aggregate Encryption(NAE)을 지원합니다.  NVE와 NAE는 볼륨의 FIPS 140-2 호환 저장 데이터 암호화를 지원하는 소프트웨어 기반 솔루션입니다. <block ref="d36456219fc3d98cd4133816e30fd33f" category="inline-link-macro-rx"></block> .</block>
   <block id="154811f59111df605f6aebc9999a1135" category="paragraph">NVE와 NAE는 모두 외부 키 관리자를 통해 지원됩니다.</block>
   <block id="80e0ce0662b2846621d1355a00843d7d" category="summary">Linux에서 Cloud Volumes ONTAP 이미지 다이제스트 파일 도구를 통해 내보낸 VHD 파일 서명 확인</block>
-  <block id="7e2f4ea87cd4ef2400c67d3a6b35c0e4" category="doc">Linux에서 Cloud Volumes ONTAP 에 대한 Azure 마켓플레이스 이미지 서명 확인</block>
   <block id="11e81e6e3ef9958c0f8028f9c79e5dbe" category="paragraph">Linux에서 내보낸 VHD 파일 서명을 검증하는 작업에는 신뢰 체인 검증, 파일 편집, 서명 검증이 포함됩니다.</block>
   <block id="6339f94a77b583074840fe198737cc13" category="list-text">Azure 이미지 파일을 다운로드하세요.<block ref="3725c06f412bedb14ffd610de312875d" category="inline-link-rx"></block> 그리고 다이제스트(.sig) 파일, 공개 키 인증서(.pem) 파일, 체인 인증서(.pem) 파일을 추출합니다.</block>
   <block id="1c70ba48a8faaae47a72ab185f6f3572" category="list-text">신뢰 사슬을 확인하세요.</block>
@@ -2708,7 +2695,6 @@
   <block id="b40380aca2b7f94b6fd1739f23b3c19b" category="paragraph">명령 프롬프트는 검증 결과에 따라 성공 또는 실패를 나타내는 메시지를 표시합니다.</block>
   <block id="7c00abf63371811634839eb405ec4038" category="list-text">작업 공간을 정리하세요.</block>
   <block id="a821b3210026c1d21c89671c2d45b1a4" category="summary">macOS에서 Cloud Volumes ONTAP 이미지 다이제스트 파일 도구를 통해 내보낸 VHD 파일 서명 확인</block>
-  <block id="a7cfd7b86c7190536d50b4749e7aadf1" category="doc">macOS에서 Cloud Volumes ONTAP 대한 Azure 마켓플레이스 이미지 서명 확인</block>
   <block id="15b1d6274a4b31b0d3be9a3bcbe74b84" category="list-text">VHD 파일의 시작 부분에서 1MB(1,048,576바이트)를 제거하고 끝 부분에서 512바이트를 제거합니다.  사용시<block ref="7aea2552dfe7eb84b9443b6fc9ba6e01" prefix=" " category="inline-code"></block> , 그<block ref="2040875c59e5bf4043fe4cfb86322cb2" prefix=" " category="inline-code"></block> 이 옵션은 파일의 K번째 바이트에서 바이트를 생성합니다.  따라서 1048577을 전달합니다.<block ref="f7803ce2a90e2cf20bc01f7ab2c60c5c" prefix=" " category="inline-code"></block> .  macOS에서는 tail 명령을 완료하는 데 약 10분이 걸릴 수 있습니다.</block>
   <block id="965eb67c5c4b0c477e47cea94faa6e75" category="list-text">OpenSSL을 사용하여 인증서에서 공개 키를 추출하고, 스트립된 파일(sign.tmp)을 서명 파일과 공개 키로 검증합니다.  명령 프롬프트는 검증 결과에 따라 성공 또는 실패를 나타내는 메시지를 표시합니다.</block>
   <block id="1ee6f28ca24808cbfb56feaccf1c3e53" category="summary">Google Cloud 명령줄을 통해 내보낸 이미지를 disk.raw 형식으로 변환합니다.</block>
@@ -3278,7 +3264,6 @@
   <block id="1dc9045fa2256d31acd9a9e96f728946" category="paragraph">높음을 선택한 경우, "이해합니다..."라는 문장을 읽고 상자를 체크하여 확인해야 합니다.</block>
   <block id="8ffbbcac612c8285be31d80ec1c1454d" category="admonition">*높음* 쓰기 속도 옵션은 Google Cloud의 Cloud Volumes ONTAP HA 쌍에서 버전 9.13.0부터 지원됩니다.</block>
   <block id="619dc876da25600cdf36ffbec25d908e" category="summary">Cloud Volumes ONTAP Azure 리소스 그룹 이동을 지원하지만 워크플로는 Azure 콘솔에서만 발생합니다.</block>
-  <block id="47b81d0548595de2006c8db7b6c6d963" category="doc">Azure 콘솔에서 Cloud Volumes ONTAP 대한 Azure 리소스 그룹 이동</block>
   <block id="c4b4f491c7eac4a25ca0d25227c44e27" category="paragraph">동일한 Azure 구독 내에서 Azure의 한 리소스 그룹에서 다른 리소스 그룹으로 Cloud Volumes ONTAP 시스템을 이동할 수 있습니다.  서로 다른 Azure 구독 간에 리소스 그룹을 이동하는 것은 지원되지 않습니다.</block>
   <block id="fa9b2b347a5943867b375a9cefa50099" category="inline-link-macro">Cloud Volumes ONTAP 시스템 제거</block>
   <block id="2432571dc15a8d67f6eec5f65d85e73f" category="list-text">Azure 콘솔에서 리소스 그룹 이동을 실행합니다.</block>
@@ -3455,7 +3440,6 @@
   <block id="0c24475ef585478c403b399a4afc227c" category="cell">노드 2의 데이터에 대한 플로팅 IP 주소</block>
   <block id="7d7ca8f39ddaf09ca365d0d1f9421649" category="cell">플로팅 IP 주소에 대한 경로 테이블</block>
   <block id="040992520398fff1b71c0e0bab8dab8a" category="summary">랜섬웨어 공격은 기업의 시간, 리소스, 평판을 앗아갈 수 있습니다. 콘솔을 사용하면 가시성, 탐지, 복구를 위한 효과적인 도구를 제공하는 NetApp 랜섬웨어 솔루션을 구현할 수 있습니다.</block>
-  <block id="a594296c21b04d237d645fb5ddbfd992" category="doc">Cloud Volumes ONTAP 에 NetApp 랜섬웨어 보호 솔루션 활성화</block>
   <block id="7a6634ed7905d41d5f94593d96c40240" category="paragraph">랜섬웨어 공격은 기업의 시간, 자원, 평판을 앗아갈 수 있습니다.  NetApp Console 사용하면 랜섬웨어에 대한 두 가지 NetApp 솔루션, 즉 일반적인 랜섬웨어 파일 확장자로부터의 보호 및 자율 랜섬웨어 보호(ARP)를 구현할 수 있습니다.  이러한 솔루션은 가시성, 탐지 및 복구를 위한 효과적인 도구를 제공합니다.</block>
   <block id="78cc5cdbd5abab66548d6b3a595b1c6c" category="section-title">일반적인 랜섬웨어 파일 확장자로부터 보호</block>
   <block id="cb868822d50ad53b1196727ed1c8c04c" category="paragraph">콘솔에서 사용할 수 있는 랜섬웨어 보호 설정을 사용하면 ONTAP FPolicy 기능을 활용하여 일반적인 랜섬웨어 파일 확장자 유형으로부터 보호할 수 있습니다.</block>
@@ -3736,7 +3720,6 @@
   <block id="35d23de0f37782d307786bb80fa04ca3" category="paragraph">해당 계약은 Google Cloud Marketplace에서 _비공개_ 제안으로 제공됩니다.</block>
   <block id="3589df8ffdf1087d97717cb81ad91c82" category="paragraph">NetApp 에서 비공개 제안을 공유한 후, 시스템을 생성하는 동안 Google Cloud Marketplace에서 구독할 때 연간 요금제를 선택할 수 있습니다.</block>
   <block id="818de76c16440469d9944b1d2c07ba57" category="summary">Google Cloud Storage는 디스크에 쓰기 전에 항상 데이터를 암호화하지만, Console API를 사용하면 고객 관리 암호화 키를 사용하는 Cloud Volumes ONTAP 시스템을 만들 수 있습니다.  이러한 키는 Cloud Key Management Service를 사용하여 GCP에서 생성하고 관리하는 키입니다.</block>
-  <block id="d9483fef78159e6b7c5c069f6308ec9e" category="doc">Cloud Volumes ONTAP 에서 고객 관리 암호화 키 사용</block>
   <block id="c76b7315caaa70d158328adc6f2de71a" category="paragraph">Google Cloud Storage는 디스크에 쓰기 전에 항상 데이터를 암호화하지만, API를 사용하면 _고객 관리 암호화 키_를 사용하는 Cloud Volumes ONTAP 시스템을 만들 수 있습니다.  이러한 키는 Cloud Key Management Service를 사용하여 GCP에서 생성하고 관리하는 키입니다.</block>
   <block id="a8f2d7f368adf46fb8b80685bfc25d43" category="list-text">키가 저장된 프로젝트에서 콘솔 에이전트 서비스 계정에 프로젝트 수준에서 올바른 권한이 있는지 확인하세요.</block>
   <block id="d8691a039deef120e0fc9c805510b54a" category="inline-link">기본적으로 서비스 계정 권한</block>
@@ -3851,7 +3834,6 @@
   <block id="b14d512a3c64fb5df16f6721b0603c63" category="paragraph">이 옵션을 사용하면 다시 로그인하라는 메시지가 표시됩니다. 이 계정의 토큰은 90일 후에 만료됩니다. 이에 대한 알림이 게시됩니다.</block>
   <block id="29e5950813e59366056c85a091ad2206" category="summary">NTP 서버를 지정하면 네트워크의 시스템 간 시간을 동기화하여 시간 차이로 인한 문제를 방지하는 데 도움이 될 수 있습니다.</block>
   <block id="b6f2459d07813a329f10d1f5ef7babc2" category="summary">자주 사용되는 데이터의 경우 SSD 또는 HDD 성능 계층을 사용하고, 비활성 데이터의 경우 객체 스토리지 용량 계층을 사용하면 Cloud Volumes ONTAP 의 스토리지 비용을 줄일 수 있습니다.  데이터 계층화는 FabricPool 기술을 기반으로 합니다.</block>
-  <block id="dc856ecc0acf613e6f450c313f378cfd" category="doc">비활성 Cloud Volumes ONTAP 데이터를 저렴한 개체 스토리지로 계층화합니다.</block>
   <block id="caf4154dd66e202bf9f092a3b5b9f070" category="paragraph">자주 사용되는 데이터의 경우 SSD 또는 HDD 성능 계층을 사용하고, 비활성 데이터의 경우 객체 스토리지 용량 계층을 사용하면 Cloud Volumes ONTAP 의 스토리지 비용을 줄일 수 있습니다.  데이터 계층화는 FabricPool 기술을 기반으로 합니다.  상위 수준 개요는 다음을 참조하세요.<block ref="69d3706831f999336fb27703356dae22" category="inline-link-macro-rx"></block> .</block>
   <block id="10647b0244486006c8ce3cf5b113d377" category="paragraph">데이터 계층화를 설정하려면 다음을 수행해야 합니다.</block>
   <block id="d39421b26d8f96d6b63ba8583d57f734" category="paragraph-title"><block ref="58f667aaf05f87159670e12bd9bc076b" category="inline-image-macro-rx" type="image"></block>지원되는 구성을 선택하세요</block>
@@ -4102,7 +4084,6 @@
   <block id="3e454df771adc9ead6632eefa975b41b" category="paragraph"><block ref="06a7153e7f90941a4abd483a38e2283b" prefix="" category="inline-code"></block></block>
   <block id="4d947fe0b5c4693f487f4fd1a4295c99" category="paragraph">예를 들면 다음과 같습니다.</block>
   <block id="44579e142f1f753a153dbb19dac8125c" category="summary">OpenSSL을 사용하여 Google Cloud에서 다운로드한 disk.raw 파일을 다이제스트 파일 내용과 비교합니다.</block>
-  <block id="bd915a4eab5328d0dbd80804cc09ee0a" category="doc">OpenSSL을 사용하여 Cloud Volumes ONTAP 에 대한 Google Cloud 이미지 disk.raw 파일을 확인합니다.</block>
   <block id="9790936d7b09c3cf187b770347ee60d1" category="paragraph">Google Cloud에서 다운로드한 disk.raw 파일을 다이제스트 파일 콘텐츠와 비교하여 확인할 수 있습니다.<block ref="4af4717946461f54169780875a3b5a98" category="inline-link-rx"></block> OpenSSL을 사용합니다.</block>
   <block id="d8272d492d8b39dd1ed365f53be37911" category="admonition">이미지를 검증하는 OpenSSL 명령은 Linux, macOS, Windows 시스템과 호환됩니다.</block>
   <block id="c275ec11ecf674a6672183664681e98f" category="list-text">OpenSSL을 사용하여 인증서를 확인합니다.</block>
@@ -4925,7 +4906,6 @@
   <block id="7dcf169bce66df3174a7d8b5c540d3f6" category="list-text"><block ref="7dcf169bce66df3174a7d8b5c540d3f6" category="inline-link-macro-rx"></block></block>
   <block id="174dd97dd1f160583ac76fa482fa6a5e" category="section-title">2025년 12월 10일</block>
   <block id="291909ca7f153a0249c5e8ab37e16843" category="sidebar">Azure에서 Premium SSD v2 디스크 성능을 관리하세요.</block>
-  <block id="0494190504419ddec15209e57cb422e1" category="doc">Azure Cloud Volumes ONTAP 에서 프리미엄 SSD 디스크의 성능 계층을 변경합니다.</block>
   <block id="953d65863cd6da0e48671f2a30151ae4" category="paragraph">Azure 포털을 사용하여 Azure의 Cloud Volumes ONTAP 에서 프리미엄 SSD 관리 디스크의 성능 등급을 업그레이드할 수 있습니다. 이는 각 프리미엄 SSD 디스크의 디스크 티어를 더 높은 성능 티어로 변경하는 수동 프로세스입니다. NVRAM 디스크의 성능 등급을 변경하면 더 높은 IOPS 및 처리량 기능을 제공하여 성능 병목 현상을 완화하고 Cloud Volumes ONTAP 시스템의 효율성을 향상시킬 수 있습니다.</block>
   <block id="39264f9aea8b7bf4280c732e8f7fcce0" category="list-text">Azure의 Cloud Volumes ONTAP 기본적으로 P20 계층에 NVRAM 용으로 프리미엄 SSD 디스크를 배포합니다. P20 등급은 대부분의 작업 부하에 적합한 균형 잡힌 성능을 제공합니다. 하지만 작업 부하에 더 높은 성능이 요구되는 경우 NVRAM 디스크를 P30과 같은 상위 등급으로 업그레이드할 수 있습니다.</block>
   <block id="5984acab069d2008cdff0ddd10ef35a8" category="admonition">현재로서는 Azure 포털을 통해서만 NVRAM 디스크를 P20 티어에서 P30 티어로 업그레이드할 수 있습니다.</block>
@@ -5028,7 +5008,6 @@
   <block id="ee315b90b56cac454504030332e26f7d" category="list-text">*위치 및 연결*: 시스템에 사용할 Google Cloud 지역 및 영역을 선택하고, 방화벽 정책을 선택한 다음, 데이터 계층화를 위해 Google Cloud 스토리지에 대한 네트워크 연결을 확인하십시오.</block>
   <block id="432f238e2167c79f023d25fc94cf7068" category="list-text">데이터 계층화를 비활성화한 경우 후속 애그리게이트에서 다시 활성화할 수 있지만, 시스템을 종료하고 Google Cloud Console에서 서비스 계정을 추가해야 합니다.</block>
   <block id="ae02630a597278f3ffd84e28ca4d3fbd" category="admonition">배포 프로세스가 완료된 후에는 Google Cloud 포털에서 시스템에서 생성된 Cloud Volumes ONTAP 구성(예: 시스템 태그 및 Google Cloud 리소스에 설정된 레이블)을 수정하지 마십시오. 이러한 구성을 변경하면 예기치 않은 동작이나 데이터 손실이 발생할 수 있습니다.</block>
-  <block id="b9e5aa43ec2007eccaf097117438e531" category="doc">기존 Cloud Volumes ONTAP 배포를 Infrastructure Manager로 전환합니다.</block>
   <block id="fe91a45b95e89e219ea69631edff8521" category="list-text"><block ref="b1042b7d7203a022c297b13679f7d1f8" prefix=" " category="inline-code"></block>에 저장된 Terraform 아티팩트.</block>
   <block id="787ab3bb526ace3e3d9f5b857facafbf" category="list-text">디버그 로그는 <block ref="abecaca0429ea0c44adcba537eb94f89" prefix=" " category="inline-code"></block> 디렉터리에 저장됩니다. 문제 해결을 위해 이 로그가 필요합니다. <block ref="6ec9e5b046607d57923aee80f990225d" prefix=" " category="inline-code"></block> 버킷에는 Terraform 로그가 저장됩니다.</block>
   <block id="07f770dff2ab3ed070b0fafe70eae22a" category="paragraph">Infrastructure Manager를 사용하는 Cloud Volumes ONTAP 시스템은 데이터와 레코드를 Google Cloud Storage 버킷에 저장합니다. 이러한 버킷에 대해 추가 비용이 발생할 수 있지만 버킷이나 해당 콘텐츠를 편집하거나 삭제하지 마십시오.</block>
@@ -5612,7 +5591,6 @@
   <block id="0608b2573e22e73db851c766dab1b407" category="list-text"><block ref="0608b2573e22e73db851c766dab1b407" category="inline-link-macro-rx"></block></block>
   <block id="b96fa5adecc8a586628bbb2ddf7d58d7" category="inline-link-macro">GCP의 Cloud Volumes ONTAP HA 쌍에 대해 알아보기</block>
   <block id="f3b274b271f89c410c3263d54f5388b1" category="list-text"><block ref="f3b274b271f89c410c3263d54f5388b1" category="inline-link-macro-rx"></block></block>
-  <block id="3b39095deba75ca5cfb3ff4ed9720d63" category="doc">Flash Cache 및 Cloud Volumes ONTAP</block>
   <block id="acda066727c453f591cee07d837ac2f9" category="list-text"><block ref="acda066727c453f591cee07d837ac2f9" category="inline-link-macro-rx"></block></block>
   <block id="f7c758ab953df7ab0596505fd272634a" category="list-text"><block ref="f7c758ab953df7ab0596505fd272634a" category="inline-link-macro-rx"></block></block>
   <block id="0e7fa6a468d03fe4518b3e9c14209fe1" category="list-text"><block ref="0e7fa6a468d03fe4518b3e9c14209fe1" category="inline-link-macro-rx"></block></block>
@@ -6427,7 +6405,6 @@
   <block id="a90ba97b5d13c19715db9ac621cd4100" category="paragraph"><block ref="4071c9cc0ee41ad60e40847a894de0de" category="inline-link-macro-rx"></block> 및 <block ref="534bf928908b00c855f51b75d262cee7" category="inline-link-macro-rx"></block>에 대해 자세히 알아보십시오.</block>
   <block id="6742b02b7c8a6d1cd7fe62e6e878022c" category="paragraph"><block ref="8419f112ddacc5ee7c9ee16688060e34" category="inline-link-macro-rx"></block> 및 <block ref="534bf928908b00c855f51b75d262cee7" category="inline-link-macro-rx"></block>에 대해 자세히 알아보십시오.</block>
   <block id="83275cd8bcf6a8230ae238a9d2e389b8" category="summary">AWS에 Cloud Volumes ONTAP을 배포하기 위한 필수 조건을 모두 충족했는지 확인하십시오.</block>
-  <block id="9e0e4788bfd5a10132309d3dca016968" category="doc">AWS의 Cloud Volumes ONTAP 배포 개요</block>
   <block id="94d456e201e43656fdfcd847325f792d" category="paragraph">Cloud Volumes ONTAP를 배포하려면 먼저 AWS 구독 및 Cloud Volumes ONTAP 라이선스에 대한 정보를 알아야 합니다. 또한 AWS 계정에 대해 생성된 NetApp Console 에이전트가 있는지 확인해야 합니다. 이 항목의 대부분 내용은 Cloud Volumes ONTAP를 배포하기 전에 Console 설정의 일부로 수행해야 합니다.</block>
   <block id="f3aee30a3a487c746572616e3f53dc9d" category="paragraph">콘솔 에이전트 생성</block>
   <block id="e7682eccbdb3edf9435592e4d7e8b791" category="paragraph">콘솔 에이전트가 아직 없는 경우 Cloud Volumes ONTAP를 배포하기 전에 먼저 생성하십시오. 인터넷에 접속할 수 없는 서브넷에 배포하는 경우 콘솔 에이전트를 수동으로 설치하고 해당 에이전트에서 실행되는 NetApp Console에 액세스하십시오.</block>
@@ -6446,7 +6423,6 @@
   <block id="9afbf91fc5dacff8aee5144e68e0c23c" category="paragraph">사전 준비 작업을 모두 완료했으면 마법사의 단계를 따라 AWS에 Cloud Volumes ONTAP을 배포할 수 있습니다.</block>
   <block id="dd80703f7d89793c8c6bcd9eb27c0ffa" category="inline-link-macro">고급 옵션을 사용하여 Cloud Volumes ONTAP 배포</block>
   <block id="63e3b7b0b8eabb63c1a575019f00025a" category="list-text"><block ref="63e3b7b0b8eabb63c1a575019f00025a" category="inline-link-macro-rx"></block></block>
-  <block id="787cdbaccf6ca660be7dec3786806671" category="doc">Azure에서 Cloud Volumes ONTAP 배포 개요</block>
   <block id="224c5fdd891fa8655debffbdbcb9b90d" category="paragraph">Cloud Volumes ONTAP를 배포하려면 먼저 Azure 구독 및 Cloud Volumes ONTAP 라이선스에 대한 정보를 알아야 합니다. 또한 Azure 구독 및 조직에 대해 NetApp Console 에이전트가 생성되었는지 확인해야 합니다. 이 항목의 대부분 내용은 Cloud Volumes ONTAP 배포를 시작하기 전에 Console 설정의 일부로 수행해야 합니다.</block>
   <block id="a8db22ad28f81f010b6c687df3b23e8f" category="paragraph">아직 Console 에이전트가 없는 경우 Cloud Volumes ONTAP를 배포하기 전에 먼저 생성하십시오.</block>
   <block id="2196f489a721c0d19335024b7f8b5fc8" category="inline-link">Azure에서 Console 에이전트 생성</block>
@@ -6458,7 +6434,6 @@
   <block id="34f79dfeddc8c0c0cf29bb075dba1e0a" category="paragraph">모든 사전 요구 사항을 충족했으면 마법사의 단계를 완료하여 Azure에 Cloud Volumes ONTAP을 배포할 수 있습니다.</block>
   <block id="6563093287f74a616e9d7ac49b4d6a44" category="paragraph">다음을 참조하십시오.</block>
   <block id="e67c04a7ad4eeda74ceb878c0553eff4" category="list-text"><block ref="e67c04a7ad4eeda74ceb878c0553eff4" category="inline-link-macro-rx"></block></block>
-  <block id="755ff4f3bf37dc77238bd9ce18d2513f" category="doc">Google Cloud에서 Cloud Volumes ONTAP 배포 개요</block>
   <block id="3c0c2050848fa2bd86d68cd9d6bc0637" category="paragraph">Cloud Volumes ONTAP를 배포하려면 먼저 Google Cloud 구독 및 Cloud Volumes ONTAP 라이선스에 대한 정보를 알아야 합니다. 또한 Google Cloud 프로젝트 및 조직에 대해 NetApp Console 에이전트가 생성되었는지 확인해야 합니다. 이 항목의 대부분 내용은 Cloud Volumes ONTAP를 배포하기 전에 Console 설정의 일부로 수행해야 합니다.</block>
   <block id="2e725ec0223114fab1b208bfbfddfb67" category="inline-link">Google Cloud에서 Console 에이전트 생성</block>
   <block id="a852172b1ba492725e8bc14ac1f7bdcc" category="paragraph">콘솔 설정 가이드를 참조하십시오: <block ref="90ca8477c27b88b3929ef47aa80c1ffc" category="inline-link-rx"></block></block>
@@ -6482,7 +6457,6 @@
   <block id="0375af31d39c4bfde1c980cd053ab2b9" category="doc">Cloud Volumes ONTAP 스토리지 VM</block>
   <block id="54448f9a8312c7b08e3e97308160554c" category="paragraph">스토리지 VM(SVM)은 클라이언트에게 스토리지 및 데이터 서비스를 제공하는 ONTAP 내에서 실행되는 가상 머신입니다. 이를 _SVM_ 또는 _vserver_라고도 합니다. Cloud Volumes ONTAP는 기본적으로 하나의 스토리지 VM으로 구성되지만, 일부 구성에서는 추가 스토리지 VM을 지원합니다.</block>
   <block id="3298e455b39f3323fcb1a4a41454ef56" category="doc">Cloud Volumes ONTAP에서 시스템 쓰기 속도 수정</block>
-  <block id="790a6eeef182c9847c5686e3d7af76cd" category="doc">Azure의 Cloud Volumes ONTAP에서 SnapMirror 트래픽 분리</block>
   <block id="668ee036e2ed867c0005914c6da1d380" category="section-title">2026년 7월 23일</block>
   <block id="22e2a7fe0db4ccace3b93579a7678955" category="paragraph">Cloud Volumes ONTAP 9.15.1부터 Azure의 단일 가용성 영역(AZ)에 고가용성(HA) 모드로 가상 머신(VM) 인스턴스를 배포할 수 있습니다. 이전의 비영역 배포와 달리 Cloud Volumes ONTAP 9.15.1은 유연한 오케스트레이션 모드의 Microsoft Virtual Machines Scale Sets를 사용하여 동일한 AZ 내에 개별 장애 도메인을 포함한 모든 리소스를 배포함으로써 최적의 가용성을 보장합니다. 이 배포 모드는 기본적으로 다음 조건을 충족하는 경우 Premium SSD v2 관리형 디스크를 사용합니다.</block>
   <block id="68367d4408e943b9268a7a6d4314fb0a" category="inline-link">Azure에서 Cloud Volumes ONTAP HA 쌍 시작하기</block>
@@ -7940,7 +7914,6 @@
   <block id="b1c99bd089b17e20a9f2a2707a599854" category="list-text">동일한 엔드포인트에<block ref="3e75383a5992a6d15fb81e872e46e256" prefix=" " category="inline-code"></block> 요청을 전송하고,<block ref="1f7f5b0a33cb78cd5f99f2d4a1cd6e29" prefix=" " category="inline-code"></block>를 시스템 ID로 교체합니다.</block>
   <block id="ed1f1798cf59d3b7e2dccb773f996a49" category="paragraph">요청 본문에서 <block ref="a10311459433adf322f2590a4987c423" prefix=" " category="inline-code"></block>을(를) <block ref="68934a3e9455fa72420237eb05902327" prefix=" " category="inline-code"></block>(으)로 설정하십시오:</block>
   <block id="840e012212b7ce51ef9cd5802d3ffc25" category="summary">ONTAP IPsec으로 보호되지 않는 Cloud Volumes ONTAP 클러스터 트래픽을 보호하려면 백엔드 클러스터 네트워크 암호화를 활성화하십시오.</block>
-  <block id="7999d03bdd5aa474a03ebcf61a2de49d" category="doc">Azure 및 Google Cloud에서 Cloud Volumes ONTAP에 대한 백엔드 클러스터 네트워크 암호화를 활성화합니다.</block>
   <block id="d6a96ea38aea023cd1fea09197b94126" category="paragraph">ONTAP은 HA 구성을 위한 백엔드 네트워크의 트래픽을 보호하기 위해 커널 TLS(kTLS) 및 소프트웨어 IPsec을 통한 클러스터 세션 관리(CSM)를 사용합니다. Cloud Volumes ONTAP 9.19.1 이상 버전에서는 이러한 보호 기능을 백엔드 클러스터 트래픽으로 확장합니다.</block>
   <block id="e0c9d8803c8bdc8ce51e91511d3f16e9" category="admonition">클러스터 네트워크 암호화를 활성화하면 클러스터 성능에 영향을 미칠 수 있습니다. 주의를 기울여 이 기능을 활성화하기 전에 환경이 추가 오버헤드를 수용할 수 있는지 확인하십시오.</block>
   <block id="3a77fed898c3fa02fcbdf21c5d1176c1" category="list-text">Cloud Volumes ONTAP 9.19.1 이상 버전을 실행 중이어야 합니다.</block>
@@ -8332,4 +8305,122 @@
   <block id="b9433802e6e744b5cc84b87da127cf0e" category="paragraph">이제 Azure의 덴마크 동부(denmarkeast) 및 인도 남중부(indiasouthcentral) 지역에 Cloud Volumes ONTAP 9.12.1 GA 이상 버전을 배포할 수 있습니다. 지원되는 배포 유형은 다음과 같습니다.</block>
   <block id="893f7f9c4326ccc9db9efcafead22429" category="list-text">영역 중복 스토리지(ZRS)를 사용한 다중 가용성 영역의 고가용성(HA) - 인도 남중부 지역에만 해당</block>
   <block id="1d13d5e4cee76a1ac900dd9c56640ddb" category="section-title">2026년 11월 24일</block>
+  <block id="dc7bed598fbe3d18606591caa4d1abc4" category="doc">Cloud Volumes ONTAP용 Azure 마켓플레이스 이미지 서명 검증</block>
+  <block id="5cbcc291bf23e6e79bd1867820790148" category="doc">Cloud Volumes ONTAP을 사용한 데이터 계층화에 대해 알아보십시오.</block>
+  <block id="0b06c320cdf81e231933ec708a4ed4ae" category="doc">Cloud Volumes ONTAP용 고가용성 구성</block>
+  <block id="9258380ec052348ddb4ce8ecdc049692" category="doc">Cloud Volumes ONTAP의 Flash Cache에 대해 알아보기</block>
+  <block id="640e0ed1f11c7349c2005dbd03d7bcae" category="doc">Cloud Volumes ONTAP이 Google Cloud 이미지를 검증하는 방법을 알아보세요.</block>
+  <block id="6b9b9e55102bb13f1ca535f28c0d3a98" category="doc">Cloud Volumes ONTAP에 대한 법적 고지</block>
+  <block id="7da92fb5319676e6d1d3c8fbbff59b3b" category="doc">Cloud Volumes ONTAP에 대한 AWS 네트워킹 요구사항</block>
+  <block id="1628ff5433400d560c64c3537e302aad" category="doc">Cloud Volumes ONTAP에 대한 Azure 네트워킹 요구사항</block>
+  <block id="dc819f3c1afb8138eba49fd10790d879" category="doc">Google Cloud에서 Cloud Volumes ONTAP용 VPC 서비스 제어 설정</block>
+  <block id="4ba21d11dbaa80daf3ae9070e72cfea1" category="doc">Cloud Volumes ONTAP에서 WORM 파일의 변조 방지 스냅샷 복사본 생성</block>
+  <block id="042f7911ad8783a575bdf6d78be4b414" category="doc">Cloud Volumes ONTAP에서 FlexCache 볼륨으로 데이터 액세스 가속화</block>
+  <block id="db033a29724d6ae6aafbef1b5082b693" category="doc">AI 및 분석을 위해 Cloud Volumes ONTAP을 Microsoft OneLake와 통합하십시오</block>
+  <block id="8bc694f2c7783cc66dbff45ddc279c3c" category="doc">Cloud Volumes ONTAP HA 쌍에 대한 Azure 유지 관리 중단을 방지합니다.</block>
+  <block id="404c3843cb366ee3d07e5f47a5f751bc" category="doc">Cloud Volumes ONTAP HA 쌍에 대한 AWS 라우팅 테이블 수정</block>
+  <block id="785d0fce0928c7f48d41e39251b2e664" category="doc">AWS에서 배치 그룹 생성을 위해 Cloud Volumes ONTAP HA 페어를 구성합니다.</block>
+  <block id="d12cb5567e0d53f1e577fd04dbca36c7" category="paragraph">AWS 단일 가용 영역(AZ)에서 Cloud Volumes ONTAP 고가용성(HA) 배포는 배치 그룹 생성에 실패할 경우 실패하고 롤백될 수 있습니다. Cloud Volumes ONTAP 노드 및 미디에이터 인스턴스를 사용할 수 없는 경우에도 배치 그룹 생성이 실패하고 배포가 롤백됩니다. 이를 방지하기 위해 배치 그룹 생성에 실패하더라도 배포가 완료되도록 구성을 수정할 수 있습니다.</block>
+  <block id="c202b1167855ffaf23f553b9ecd0c29b" category="summary">구독 및 청구 방식에 따라 NetApp Intelligent Services에서 AWS Marketplace의 독립형 목록으로 Cloud Volumes ONTAP 청구를 이전하십시오.</block>
+  <block id="ae888af3cff4b70a82228ba30a161841" category="doc">AWS에서 NIS 구독을 독립형 Cloud Volumes ONTAP 구독으로 변환</block>
+  <block id="b7d9caa0688260f82821ec1ed52a4e2c" category="paragraph">AWS Marketplace에서 Cloud Volumes ONTAP 사용량을 NetApp Intelligent Services(NIS) 목록에서 Cloud Volumes ONTAP 독립 실행형 목록(NSL)으로 이전하십시오.</block>
+  <block id="337650df47bda1ffa7be75d1aa8c7513" category="inline-link">다중 구독 모델</block>
+  <block id="11c0c64c6bca24fc286f11dcf800c4a6" category="paragraph">독립형 목록은 AWS Marketplace에서 Cloud Volumes ONTAP을 구매하는 데 권장되는 경로이며, 전용 구독 모델을 제공합니다. 독립형 목록은 Cloud Volumes ONTAP Essentials 라이선스만 지원합니다. Cloud Volumes ONTAP Professional 라이선스, NetApp Backup and Recovery 또는 NetApp Disaster Recovery 및 NetApp Ransomware Resilience 등 기타 NetApp Data Services를 사용하려면 NIS 구독을 계속 사용해야 합니다. 데이터 서비스와 함께 Cloud Volumes ONTAP Essentials Primary 또는 Essentials Secondary 라이선스를 사용하려면 지원되는<block ref="92f33c2b9e7ddd185cf6c1aa61016901" category="inline-link-rx"></block>에서 NSL 및 NIS 목록을 모두 사용할 수 있습니다.</block>
+  <block id="19a09844a6ab598aecd5446cb72338e9" category="paragraph">단일 NetApp Console 계정은 한 번에 여러 마켓플레이스 구독을 보유할 수 있습니다. Cloud Volumes ONTAP에 대한 Essentials 라이선스가 있는 경우, 청구 기본 설정에서 다르게 구성하지 않는 한 시스템에서 자동으로 NSL을 통해 사용량 요금을 라우팅합니다. 다음과 같은 조합을 사용할 수 있습니다:</block>
+  <block id="56ee3495a32081ccb6d2376eab391bfa" category="cell">목록</block>
+  <block id="b622ba7d90f3025a538b8ec0c8b397c6" category="list-text">Cloud Volumes ONTAP Essentials 기본</block>
+  <block id="bc8c00559c64bbd1ab3e5f234164628a" category="list-text">Cloud Volumes ONTAP Essentials 보조</block>
+  <block id="88c6a525ed2fe399b147abf16c742553" category="paragraph">사용량 기반 요금제(PAYGO) 또는 연간 계약 방식의 NSL</block>
+  <block id="3803e8fceeeadbf4b5f800bd0b366c22" category="list-text">Cloud Volumes ONTAP Professional 라이선스</block>
+  <block id="e413eba49b15917b0c9dbf2620f3e66e" category="list-text">재해 복구</block>
+  <block id="c36b12344113082dcf8a9786e36a3536" category="list-text">랜섬웨어 복원력</block>
+  <block id="e5e5a945280ecec3d7fe5db876557aea" category="paragraph">PAYGO 또는 연간 계약 방식의 NIS</block>
+  <block id="60ad52e38cf5f0b390c3b8f0a1a2fc93" category="paragraph">Cloud Volumes ONTAP Essentials Primary/Essentials Secondary와 Backup and Recovery 또는 기타 데이터 서비스 모두</block>
+  <block id="7cf8ac41dedafa8eadbc0c0a550f8f49" category="paragraph">Cloud Volumes ONTAP Essentials Primary/Essentials Secondary용 NSL 및 백업 및 복구 또는 데이터 서비스용 NIS</block>
+  <block id="837f5eeb94f48fb787cd93c316f6abb0" category="paragraph">기존 상품 및 마켓플레이스 구독 현황을 검토하고 향후 사용량과 라이선스 요구 사항을 예측하십시오. 다음 사항을 고려하십시오.</block>
+  <block id="e51007f500f5fe9731e5853b27a5a67c" category="list-text">현재 사용 중인 Cloud Volumes ONTAP 라이선스 또는 요금 청구 방식은 다음과 같습니다.</block>
+  <block id="59bcede5f47f09bb9862e65887896961" category="list-text">Cloud Volumes ONTAP 에센셜</block>
+  <block id="51f8387c68649a36048b2689eb222c9c" category="list-text">Cloud Volumes ONTAP 프로페셔널</block>
+  <block id="85f8aa528b875d49f1c9feeba9be4d50" category="list-text">Backup and Recovery 또는 기타 데이터 서비스 요구사항</block>
+  <block id="33c9f370b912e528cbd81baf6526aabb" category="list-text">기존 NIS 또는 NSL 계약의 상태</block>
+  <block id="d743ec1cf37f02612964b6966715f923" category="list-text">현재 콘솔 계정과 연결된 AWS Marketplace 목록</block>
+  <block id="ab135aa5587c442a331d4a7f12d60050" category="section-title">Essentials 라이선스를 사용하여 Cloud Volumes ONTAP NIS 구독을 변환하십시오.</block>
+  <block id="713ce0f9f104441832c79b4dd1e142f4" category="paragraph">NIS PAYGO 또는 연간 구독을 통해 Cloud Volumes ONTAP Essentials 라이선스를 보유하고 있고 Backup and Recovery 또는 기타 데이터 서비스를 사용하지 않는 경우 이 시나리오를 사용하십시오. 전환 후에는 NSL PAYGO 또는 연간 구독을 통해 Cloud Volumes ONTAP Essentials 라이선스를 보유하게 됩니다.</block>
+  <block id="9228e387a3e6926a5e90ca4344ebac39" category="section-title">PAYGO 구독 전환</block>
+  <block id="ffcc76a447262875ad4c474879e621e3" category="paragraph">전환 전에 Cloud Volumes ONTAP NIS PAYGO 구독을 보유하고 있습니다.</block>
+  <block id="56fa87404c12730ecd7dd2936ab3e9ff" category="list-text">AWS Marketplace에서 Cloud Volumes ONTAP NSL PAYGO 구독을 신청하고 해당 NSL 구독을 콘솔 계정과 연결하십시오. <block ref="6090cd5dc2e277d20ba5083153f46134" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="a16c1152b003840c33e97f8322bae0c2" category="inline-link">Licenses and subscriptions: 결제 기본 설정 설정</block>
+  <block id="33554fe0643bfcc8f90c714f846b9384" category="list-text">콘솔에서 *관리 &gt; Licenses and subscriptions*으로 이동하여 Cloud Volumes ONTAP 청구에 올바른 구독이 선택되어 있는지 확인하십시오. <block ref="e783318645ebdf5beb233a5aaeee30e9" category="inline-link-rx"></block>을(를) 참조하십시오.</block>
+  <block id="1fd4d4b15e7b1f2d167f3c1174f42651" category="list-text">청구 및 권한 상태를 확인하십시오.</block>
+  <block id="9a8368590ae1f8280feef72b7dd90701" category="inline-link">Licenses and subscriptions: 구독 제거</block>
+  <block id="dc949b466360e0cc18ac9afa42cb42e0" category="list-text">더 이상 필요하지 않은 경우 NIS 구독을 제거하십시오. <block ref="1ba28f5fe560af95cd73c014baee08da" category="inline-link-rx"></block>을(를) 참조하십시오.</block>
+  <block id="7c69cfaa4ef1e24e94adf4132c96f11d" category="section-title">연간 계약 또는 개별 제안 전환</block>
+  <block id="f087cccadd414afe69c6fab8f37b5e98" category="paragraph">전환 전에 Cloud Volumes ONTAP NIS 연간 계약이 있습니다.</block>
+  <block id="5bc4a3320dd1cacb87ab7b48fd9a2ddf" category="list-text">NSL 목록을 통해 Cloud Volumes ONTAP에 대한 교체 또는 수정 프라이빗 오퍼를 받으십시오. NetApp 계정 담당 팀에 문의하십시오.</block>
+  <block id="9268472feb4064981306c0934ad2c0d8" category="inline-link">Licenses and subscriptions: AWS Marketplace 비공개 오퍼 수락 및 구성</block>
+  <block id="4e6bd9ea9fd34f9ec557cad3f98a7e4a" category="list-text">새 제안을 수락하고, 새 구독을 활성화하며, NSL 구독을 콘솔 계정과 연결하십시오. <block ref="691ae850f5409e1682e96e6f661e4dd0" category="inline-link-rx"></block>을(를) 참조하십시오.</block>
+  <block id="0c8039041b5c2dfd91aa1adda64723dc" category="list-text">*관리 &gt; Licenses and subscriptions*으로 이동하여 Cloud Volumes ONTAP 청구에 올바른 구독이 우선 적용되는지 확인하십시오. <block ref="e783318645ebdf5beb233a5aaeee30e9" category="inline-link-rx"></block>을 참조하십시오.</block>
+  <block id="af9ac15b96bb4817268e4aa6abc504f0" category="list-text">요금 청구 및 결제 설정을 확인하십시오.</block>
+  <block id="17535ec7ba18455b537124cf53347056" category="section-title">Backup을 사용하는 Cloud Volumes ONTAP Essentials 구독 변환</block>
+  <block id="670f1fd587a96ccc968b05fb03ae3342" category="paragraph">Cloud Volumes ONTAP Essentials 라이선스가 포함된 NIS PAYGO 또는 연간 구독이 있고 백업 및 복구 또는 기타 데이터 서비스가 활성화된 경우 이 시나리오를 사용하십시오. 전환 후에는 Cloud Volumes ONTAP에 대해 NSL PAYGO 또는 연간 구독을 사용하고, 백업 및 복구 또는 데이터 서비스에 대해 NIS 구독을 사용합니다.</block>
+  <block id="d7bc03393776fc45d9ef5c0696c06284" category="list-text">AWS Marketplace에서 Cloud Volumes ONTAP용 NSL PAYGO 상품을 구독하십시오. <block ref="6090cd5dc2e277d20ba5083153f46134" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="30e3db58071a27da5560278ac9bb5daa" category="list-text">Backup and Recovery용 NIS 구독을 유지하거나, 구독이 없는 경우 추가하십시오.</block>
+  <block id="42e1895061b98a84cf5e43ea012b483c" category="inline-link">Licenses and subscriptions: 콘솔 계정에 구독 연결</block>
+  <block id="1ddbe4a14fadb4b65a6855331ad60180" category="list-text">두 구독을 동일한 콘솔 계정에 연결하십시오. <block ref="4e41dee64d19f498c3e95227f4b50ae6" category="inline-link-rx"></block>을(를) 참조하십시오.</block>
+  <block id="8f9f7d5bb115041e57a8b6da18cfb699" category="inline-link">Licenses and subscriptions: 결제 기본 설정을 확인하십시오</block>
+  <block id="b37c66446eea563f03cfd61d100c784f" category="list-text">요금 청구 및 결제 설정을 확인하십시오. <block ref="3a89b5aceac12d800afc506c76ffc30f" category="inline-link-rx"></block>을(를) 참조하십시오.</block>
+  <block id="79c9150c12324ba2601d2e9089f85853" category="inline-link">Licenses and subscriptions: AWS의 Cloud Volumes ONTAP 및 데이터 서비스에 대한 유연한 요금 청구</block>
+  <block id="95858148522f311a1e783a99398670d7" category="list-text">Cloud Volumes ONTAP 요금은 NSL 구독을 통해, 데이터 서비스 요금은 NIS 구독을 통해 청구되는지 확인하십시오. <block ref="94d6cb0616e5102ff25eb990f4a78558" category="inline-link-rx"></block>을(를) 참조하십시오.</block>
+  <block id="af545e665569ac298868dcc7e8e825a5" category="paragraph">전환 전에 Cloud Volumes ONTAP NIS 연간 계약 또는 개별 제안을 보유하고 있습니다.</block>
+  <block id="8890e427bcdae02f4e9641e650080501" category="list-text">다음 방법 중 하나를 통해 Backup and Recovery에 대한 유효한 NIS 구독을 확보하거나 유지하십시오.</block>
+  <block id="b6558bb45cf061d90d63b5c139bec62f" category="list-text">NIS PAYGO 구독을 통해</block>
+  <block id="ae1af9794687a7f484ce1ae91b52847d" category="list-text">Backup and Recovery 또는 기타 데이터 서비스를 포함하는 신규 또는 수정된 NIS 비공개 제안을 통해</block>
+  <block id="eeea7eba55e242aafba10670bce1ebce" category="inline-link">다중 구독 구성</block>
+  <block id="8a009a3cfb5e8f7e074fb59ead59f09f" category="paragraph">지원되는 <block ref="b7b37e283e1062029828c0c2de5146a5" category="inline-link-rx"></block>이(가) 있습니다.</block>
+  <block id="21f50e75a7875d18980f74b6cd1b5ff2" category="section-title">데이터 서비스 없이 Cloud Volumes ONTAP Professional 구독 변환</block>
+  <block id="042c3431935b885b27110a241b4d7712" category="paragraph">Cloud Volumes ONTAP NIS 구독(Professional 라이선스 포함)을 보유하고 있으며 Backup and Recovery 또는 기타 데이터 서비스를 현재 사용하지 않거나 사용할 계획이 없는 경우, 요금제를 Professional에서 Essentials로 변경해야 합니다. 권장되는 대상 상태는 Cloud Volumes ONTAP NSL 구독(Essentials 라이선스 포함)입니다.</block>
+  <block id="59c828f10d9bd537444323ef1ead1318" category="admonition">NIS 구독이 만료되거나 제거하기 전에 Professional에서 Essentials로의 전환을 완료해야 합니다.</block>
+  <block id="1e14f1d35c74a851586056fd880bd8e1" category="paragraph">과금 방식을 전환하지 않으면:</block>
+  <block id="748898ae7b7c083e7aadae3d90b1dcee" category="list-text">Cloud Volumes ONTAP 시스템에 대한 요금은 기존 NIS Professional 라이선스를 통해 계속 청구됩니다.</block>
+  <block id="33fca55dcd56fc69aa1100ed480112b0" category="list-text">더 이상 Cloud Volumes ONTAP 사용량에 대한 요금 청구를 진행할 수 있는 유효한 Professional 청구 경로가 없습니다.</block>
+  <block id="2c88551e7f625f83004caf95eab0017e" category="list-text">NIS 구독이 만료되면 변환 워크플로를 더 이상 사용할 수 없게 될 수 있습니다.</block>
+  <block id="c812ddc39cb2fd7d0f51d03af943738a" category="section-title">PAYGO 구독 방식의 Professional 패키지 전환</block>
+  <block id="9126bb34b515dbc403be1eaecd574a35" category="inline-link">Licenses and subscriptions: 요금 청구 방식 변경</block>
+  <block id="ab9c9eb7204574687b0816044fcde6b4" category="list-text">과금 방식을 Professional에서 Essentials로 변경하십시오. <block ref="9b31e27de340ae02845480bda5f99b91" category="inline-link-rx"></block>을(를) 참조하십시오.</block>
+  <block id="c858dc10a6a60cc88f112871c06ac541" category="list-text">NSL 구독을 Console 계정과 연결합니다. <block ref="4e41dee64d19f498c3e95227f4b50ae6" category="inline-link-rx"></block>을 참조하십시오.</block>
+  <block id="42b58eb30095379156ff4507b3984fcb" category="list-text">요금 청구 및 결제 설정을 확인하십시오. <block ref="94d6cb0616e5102ff25eb990f4a78558" category="inline-link-rx"></block>을(를) 참조하십시오.</block>
+  <block id="399aae2ae39db69243ce6c9bccabce9d" category="list-text">NSL을 통해 Cloud Volumes ONTAP Essentials에 대한 교체 또는 변경 비공개 제안을 받으십시오. NetApp 계정 담당 팀에 문의하십시오.</block>
+  <block id="eae3c850039cfe958563ecb94a21720f" category="paragraph">다음과 같은 문제가 발생했을 때 수행해야 할 작업을 알아보십시오:</block>
+  <block id="067fc58c3f9faa49fca09ada3488a34b" category="section-title">귀하는 Cloud Volumes ONTAP Professional 패키지를 보유하고 있습니다.</block>
+  <block id="ad9af0602496fe49e45123f718572570" category="paragraph">Cloud Volumes ONTAP 구독을 보유하고 있고 NSL로 전환하려는 경우, Professional에서 Essentials로의 전환만 지원됩니다. Professional 기능 사용을 중단하고 Essentials로 전환하려면 결제 방식을 Professional에서 Essentials로 변경해야 합니다:</block>
+  <block id="fa858089ab60ec176480b8ea8f032068" category="paragraph"><block ref="9d38308e65dc5763d6dfebbca494cfa4" category="inline-link-rx"></block>.</block>
+  <block id="ba7f4e8449c3ffa653e943695c332382" category="section-title">시스템은 NSL 구독 후에도 Professional 패키지를 사용합니다</block>
+  <block id="4ef987ed5770ee294dc7e99aa930d44b" category="paragraph">이러한 동작은 예상된 것입니다. NSL은 Essentials 라이선스 패키지만 지원합니다. 다음 중 하나를 수행하십시오.</block>
+  <block id="1df5a4e29bbaf4256dc2821efe0d64eb" category="list-text">NIS 구독을 통해 프로페셔널 패키지에 대한 청구를 계속 진행하십시오.</block>
+  <block id="c958ae98d76d77bf2cd745bef8c701f9" category="section-title">백업 및 복구 또는 데이터 서비스를 사용 중이며 NSL로 이전하려는 경우</block>
+  <block id="005e5930d0715ff054b07d19d9b0d0fa" category="inline-link">Licenses and subscriptions: 결제 설정 관리</block>
+  <block id="cff98273bffb9daab2b2c38fa23f7f90" category="paragraph">멀티 구독 모델에서 Backup and Recovery 또는 데이터 서비스에는 NIS 구독을 계속 사용하고 Cloud Volumes ONTAP에는 NSL 구독을 사용하십시오. <block ref="74fa998026b6cb97671377ed2cabb165" category="inline-link-rx"></block>을 참조하십시오.</block>
+  <block id="58e2f0c581ba69d0803ad140fc2d7289" category="doc">Cloud Volumes ONTAP 노드 기반 라이선스를 용량 기반 라이선스로 변환</block>
+  <block id="7f9da09dbae147c336e0451e5e9f44c6" category="doc">Cloud Volumes ONTAP의 백엔드 클러스터 네트워크 암호화 활성화</block>
+  <block id="28dd3c86492dce54400dea0063805398" category="doc">Cloud Volumes ONTAP에서 Azure Private Link 또는 서비스 엔드포인트 사용</block>
+  <block id="b54275047d1fe06248fd15dc8116aeeb" category="doc">NetApp 암호화로 Cloud Volumes ONTAP 볼륨 암호화</block>
+  <block id="c56cdc504add6fe934d608152bd376a9" category="doc">Linux에서 Cloud Volumes ONTAP용 Azure 이미지 서명을 확인하십시오.</block>
+  <block id="c4d86f96e530f6ed6d572c2f813e87db" category="doc">macOS에서 Cloud Volumes ONTAP용 Azure 이미지 서명을 확인하십시오.</block>
+  <block id="e677aac4aaafc90616c8819150b1759f" category="doc">Cloud Volumes ONTAP 배포를 Infrastructure Manager로 변환</block>
+  <block id="5eaccb01010926a660dd6cc8e22d6f6f" category="doc">Cloud Volumes ONTAP 지원 받기</block>
+  <block id="4c015cb055809ee865e6639b7540c8b1" category="doc">AWS에서 Cloud Volumes ONTAP 시작하기</block>
+  <block id="794498a601ca64cfd80cd3e4d5830692" category="doc">Azure에서 Cloud Volumes ONTAP 시작하기</block>
+  <block id="dc3a3b69be7ee6be922664e8486d08a1" category="doc">Google Cloud에서 Cloud Volumes ONTAP 시작하기</block>
+  <block id="e59a1609bab49b796852cd69501165f4" category="doc">Workload Factory를 사용하여 Azure에서 Cloud Volumes ONTAP 구성을 개선하십시오.</block>
+  <block id="6d9e96987b88cdcb232b7970bf4c20b7" category="doc">Google Cloud에서 Cloud Volumes ONTAP용 스토리지 VM 관리</block>
+  <block id="2bb93fa90bb8d3d929f5cd1869b38c89" category="doc">Cloud Volumes ONTAP에서 스토리지 VM 관리</block>
+  <block id="65303dd4f66fa8179300ad7d4523991a" category="doc">Azure에서 Cloud Volumes ONTAP 리소스 그룹을 이동합니다</block>
+  <block id="e275a348cfbea01fb5c1c502c1189381" category="doc">Cloud Volumes ONTAP에 대한 랜섬웨어 보호 활성화</block>
+  <block id="10402976e7f91dbb78068c4c6ee576c6" category="doc">Azure의 Cloud Volumes ONTAP에 대한 SnapMirror 트래픽 분리</block>
+  <block id="a0f0a1e643b185693f6e81fc1393790c" category="doc">Cloud Volumes ONTAP에서 고객 관리 암호화 키 사용</block>
+  <block id="9cecfa756697109a50bac4527ce46a67" category="doc">Cloud Volumes ONTAP 지원 등록</block>
+  <block id="75932bbaa09f32468aa9d35c3ccc4837" category="doc">비활성 Cloud Volumes ONTAP 데이터를 저비용 오브젝트 스토리지로 계층화합니다</block>
+  <block id="74f9aca10e2756e0a6e4f98283b16ab2" category="doc">Azure의 Cloud Volumes ONTAP에 대한 Premium SSD 디스크 성능 계층을 변경합니다.</block>
+  <block id="561024775ce4912cba9fe28384d03237" category="doc">OpenSSL을 사용하여 Cloud Volumes ONTAP용 Google Cloud 이미지를 검증합니다.</block>
+  <block id="45158acc9812c40a91f41bbdad469d0f" category="sidebar">NIS 구독을 AWS의 독립형 구독으로 변환</block>
 </blocks>

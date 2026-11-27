@@ -1,0 +1,224 @@
+---
+sidebar: sidebar 
+permalink: task-convert-nis-nsl.html 
+keywords: NIS, NSL, NetApp Intelligent Services, standalone listing, marketplace subscription, migrate, convert, charging method, Essentials, Professional, backup 
+summary: 구독 및 청구 방식에 따라 NetApp Intelligent Services에서 AWS Marketplace의 독립형 목록으로 Cloud Volumes ONTAP 청구를 이전하십시오. 
+---
+= AWS에서 NIS 구독을 독립형 Cloud Volumes ONTAP 구독으로 변환
+:hardbreaks:
+:allow-uri-read: 
+:icons: font
+:imagesdir: ./media/
+
+
+[role="lead"]
+AWS Marketplace에서 Cloud Volumes ONTAP 사용량을 NetApp Intelligent Services(NIS) 목록에서 Cloud Volumes ONTAP 독립 실행형 목록(NSL)으로 이전하십시오.
+
+독립형 목록은 AWS Marketplace에서 Cloud Volumes ONTAP을 구매하는 데 권장되는 경로이며, 전용 구독 모델을 제공합니다. 독립형 목록은 Cloud Volumes ONTAP Essentials 라이선스만 지원합니다. Cloud Volumes ONTAP Professional 라이선스, NetApp Backup and Recovery 또는 NetApp Disaster Recovery 및 NetApp Ransomware Resilience 등 기타 NetApp Data Services를 사용하려면 NIS 구독을 계속 사용해야 합니다. 데이터 서비스와 함께 Cloud Volumes ONTAP Essentials Primary 또는 Essentials Secondary 라이선스를 사용하려면 지원되는 https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-billing-preferences.html#flexible-billing-for-cloud-volumes-ontap-and-data-services-in-aws["다중 구독 모델"^]에서 NSL 및 NIS 목록을 모두 사용할 수 있습니다.
+
+단일 NetApp Console 계정은 한 번에 여러 마켓플레이스 구독을 보유할 수 있습니다. Cloud Volumes ONTAP에 대한 Essentials 라이선스가 있는 경우, 청구 기본 설정에서 다르게 구성하지 않는 한 시스템에서 자동으로 NSL을 통해 사용량 요금을 라우팅합니다. 다음과 같은 조합을 사용할 수 있습니다:
+
+[cols="2*"]
+|===
+| 서비스 | 목록 
+
+
+ a| 
+* Cloud Volumes ONTAP Essentials 기본
+* Cloud Volumes ONTAP Essentials 보조
+
+ a| 
+사용량 기반 요금제(PAYGO) 또는 연간 계약 방식의 NSL
+
+
+
+ a| 
+* Cloud Volumes ONTAP Professional 라이선스
+* 백업 및 복구
+* 재해 복구
+* 랜섬웨어 복원력
+
+ a| 
+PAYGO 또는 연간 계약 방식의 NIS
+
+
+
+ a| 
+Cloud Volumes ONTAP Essentials Primary/Essentials Secondary와 Backup and Recovery 또는 기타 데이터 서비스 모두
+ a| 
+Cloud Volumes ONTAP Essentials Primary/Essentials Secondary용 NSL 및 백업 및 복구 또는 데이터 서비스용 NIS
+
+|===
+.시작하기 전에
+기존 상품 및 마켓플레이스 구독 현황을 검토하고 향후 사용량과 라이선스 요구 사항을 예측하십시오. 다음 사항을 고려하십시오.
+
+* 현재 사용 중인 Cloud Volumes ONTAP 라이선스 또는 요금 청구 방식은 다음과 같습니다.
++
+** Cloud Volumes ONTAP 에센셜
+** Cloud Volumes ONTAP 프로페셔널
+
+
+* Backup and Recovery 또는 기타 데이터 서비스 요구사항
+* 기존 NIS 또는 NSL 계약의 상태
+* 현재 콘솔 계정과 연결된 AWS Marketplace 목록
+
+
+
+
+[[convert-cloud-volumes-ontap-nis-subscriptions-with-an-essentials-license]]
+== Essentials 라이선스를 사용하여 Cloud Volumes ONTAP NIS 구독을 변환하십시오.
+
+NIS PAYGO 또는 연간 구독을 통해 Cloud Volumes ONTAP Essentials 라이선스를 보유하고 있고 Backup and Recovery 또는 기타 데이터 서비스를 사용하지 않는 경우 이 시나리오를 사용하십시오. 전환 후에는 NSL PAYGO 또는 연간 구독을 통해 Cloud Volumes ONTAP Essentials 라이선스를 보유하게 됩니다.
+
+
+
+[[convert-a-paygo-subscription]]
+=== PAYGO 구독 전환
+
+전환 전에 Cloud Volumes ONTAP NIS PAYGO 구독을 보유하고 있습니다.
+
+.단계
+. AWS Marketplace에서 Cloud Volumes ONTAP NSL PAYGO 구독을 신청하고 해당 NSL 구독을 콘솔 계정과 연결하십시오. link:task-onboard-cvo-aws-marketplace.html["AWS Marketplace의 독립 실행형 제품 목록을 사용하여 Cloud Volumes ONTAP 배포"]을(를) 참조하십시오.
+. 콘솔에서 *관리 > Licenses and subscriptions*으로 이동하여 Cloud Volumes ONTAP 청구에 올바른 구독이 선택되어 있는지 확인하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-billing-preferences.html#set-billing-preferences["Licenses and subscriptions: 결제 기본 설정 설정"^]을(를) 참조하십시오.
+. 청구 및 권한 상태를 확인하십시오.
+. 더 이상 필요하지 않은 경우 NIS 구독을 제거하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: 구독 제거"^]을(를) 참조하십시오.
+
+
+
+
+[[convert-an-annual-contract-or-private-offer]]
+=== 연간 계약 또는 개별 제안 전환
+
+전환 전에 Cloud Volumes ONTAP NIS 연간 계약이 있습니다.
+
+.단계
+. NSL 목록을 통해 Cloud Volumes ONTAP에 대한 교체 또는 수정 프라이빗 오퍼를 받으십시오. NetApp 계정 담당 팀에 문의하십시오.
+. 새 제안을 수락하고, 새 구독을 활성화하며, NSL 구독을 콘솔 계정과 연결하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-private-aws.html#accept-the-private-offer-in-the-aws-marketplace-portal["Licenses and subscriptions: AWS Marketplace 비공개 오퍼 수락 및 구성"^]을(를) 참조하십시오.
+. *관리 > Licenses and subscriptions*으로 이동하여 Cloud Volumes ONTAP 청구에 올바른 구독이 우선 적용되는지 확인하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-billing-preferences.html#set-billing-preferences["Licenses and subscriptions: 결제 기본 설정 설정"^]을 참조하십시오.
+. 요금 청구 및 결제 설정을 확인하십시오.
+. 더 이상 필요하지 않은 경우 NIS 구독을 제거하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: 구독 제거"^]을(를) 참조하십시오.
+
+
+
+
+[[convert-cloud-volumes-ontap-essentials-subscriptions-that-use-backup]]
+== Backup을 사용하는 Cloud Volumes ONTAP Essentials 구독 변환
+
+Cloud Volumes ONTAP Essentials 라이선스가 포함된 NIS PAYGO 또는 연간 구독이 있고 백업 및 복구 또는 기타 데이터 서비스가 활성화된 경우 이 시나리오를 사용하십시오. 전환 후에는 Cloud Volumes ONTAP에 대해 NSL PAYGO 또는 연간 구독을 사용하고, 백업 및 복구 또는 데이터 서비스에 대해 NIS 구독을 사용합니다.
+
+
+
+[[convert-a-paygo-subscription]]
+=== PAYGO 구독 전환
+
+전환 전에 Cloud Volumes ONTAP NIS PAYGO 구독을 보유하고 있습니다.
+
+.단계
+. AWS Marketplace에서 Cloud Volumes ONTAP용 NSL PAYGO 상품을 구독하십시오. link:task-onboard-cvo-aws-marketplace.html["AWS Marketplace의 독립 실행형 제품 목록을 사용하여 Cloud Volumes ONTAP 배포"]을(를) 참조하십시오.
+. Backup and Recovery용 NIS 구독을 유지하거나, 구독이 없는 경우 추가하십시오.
+. 두 구독을 동일한 콘솔 계정에 연결하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: 콘솔 계정에 구독 연결"^]을(를) 참조하십시오.
+. 요금 청구 및 결제 설정을 확인하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-billing-preferences.html#verify-billing-preferences["Licenses and subscriptions: 결제 기본 설정을 확인하십시오"^]을(를) 참조하십시오.
+. Cloud Volumes ONTAP 요금은 NSL 구독을 통해, 데이터 서비스 요금은 NIS 구독을 통해 청구되는지 확인하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-billing-preferences.html#flexible-billing-for-cloud-volumes-ontap-and-data-services-in-aws["Licenses and subscriptions: AWS의 Cloud Volumes ONTAP 및 데이터 서비스에 대한 유연한 요금 청구"^]을(를) 참조하십시오.
+
+
+
+
+[[convert-an-annual-contract-or-private-offer]]
+=== 연간 계약 또는 개별 제안 전환
+
+전환 전에 Cloud Volumes ONTAP NIS 연간 계약 또는 개별 제안을 보유하고 있습니다.
+
+.단계
+. NSL 목록을 통해 Cloud Volumes ONTAP에 대한 교체 또는 수정 프라이빗 오퍼를 받으십시오. NetApp 계정 담당 팀에 문의하십시오.
+. 다음 방법 중 하나를 통해 Backup and Recovery에 대한 유효한 NIS 구독을 확보하거나 유지하십시오.
++
+** NIS PAYGO 구독을 통해
+** Backup and Recovery 또는 기타 데이터 서비스를 포함하는 신규 또는 수정된 NIS 비공개 제안을 통해
+
+
+. 새 제안을 수락하고, 새 구독을 활성화하며, NSL 구독을 콘솔 계정과 연결하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-private-aws.html#accept-the-private-offer-in-the-aws-marketplace-portal["Licenses and subscriptions: AWS Marketplace 비공개 오퍼 수락 및 구성"^]을(를) 참조하십시오.
+. 두 구독을 동일한 콘솔 계정에 연결하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: 콘솔 계정에 구독 연결"^]을(를) 참조하십시오.
+. 요금 청구 및 결제 설정을 확인하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-billing-preferences.html#verify-billing-preferences["Licenses and subscriptions: 결제 기본 설정을 확인하십시오"^]을(를) 참조하십시오.
+. Cloud Volumes ONTAP 요금은 NSL 구독을 통해, 데이터 서비스 요금은 NIS 구독을 통해 청구되는지 확인하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-billing-preferences.html#flexible-billing-for-cloud-volumes-ontap-and-data-services-in-aws["Licenses and subscriptions: AWS의 Cloud Volumes ONTAP 및 데이터 서비스에 대한 유연한 요금 청구"^]을(를) 참조하십시오.
+
+
+.결과
+지원되는  https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-billing-preferences.html#flexible-billing-for-cloud-volumes-ontap-and-data-services-in-aws["다중 구독 구성"^]이(가) 있습니다.
+
+
+
+[[convert-cloud-volumes-ontap-professional-subscriptions-without-data-services]]
+== 데이터 서비스 없이 Cloud Volumes ONTAP Professional 구독 변환
+
+Cloud Volumes ONTAP NIS 구독(Professional 라이선스 포함)을 보유하고 있으며 Backup and Recovery 또는 기타 데이터 서비스를 현재 사용하지 않거나 사용할 계획이 없는 경우, 요금제를 Professional에서 Essentials로 변경해야 합니다. 권장되는 대상 상태는 Cloud Volumes ONTAP NSL 구독(Essentials 라이선스 포함)입니다.
+
+
+NOTE: NIS 구독이 만료되거나 제거하기 전에 Professional에서 Essentials로의 전환을 완료해야 합니다.
+
+과금 방식을 전환하지 않으면:
+
+* Cloud Volumes ONTAP 시스템에 대한 요금은 기존 NIS Professional 라이선스를 통해 계속 청구됩니다.
+* 더 이상 Cloud Volumes ONTAP 사용량에 대한 요금 청구를 진행할 수 있는 유효한 Professional 청구 경로가 없습니다.
+* NIS 구독이 만료되면 변환 워크플로를 더 이상 사용할 수 없게 될 수 있습니다.
+
+
+
+
+[[convert-a-professional-package-with-paygo-subscription]]
+=== PAYGO 구독 방식의 Professional 패키지 전환
+
+.단계
+. 과금 방식을 Professional에서 Essentials로 변경하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-capacity-licenses.html#change-charging-methods["Licenses and subscriptions: 요금 청구 방식 변경"^]을(를) 참조하십시오.
+. AWS Marketplace에서 Cloud Volumes ONTAP용 NSL PAYGO 상품을 구독하십시오. link:task-onboard-cvo-aws-marketplace.html["AWS Marketplace의 독립 실행형 제품 목록을 사용하여 Cloud Volumes ONTAP 배포"]을(를) 참조하십시오.
+. NSL 구독을 Console 계정과 연결합니다.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: 콘솔 계정에 구독 연결"^]을 참조하십시오.
+. 요금 청구 및 결제 설정을 확인하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-billing-preferences.html#flexible-billing-for-cloud-volumes-ontap-and-data-services-in-aws["Licenses and subscriptions: AWS의 Cloud Volumes ONTAP 및 데이터 서비스에 대한 유연한 요금 청구"^]을(를) 참조하십시오.
+. 더 이상 필요하지 않은 경우 NIS 구독을 제거하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: 구독 제거"^]을(를) 참조하십시오.
+
+
+
+
+[[convert-an-annual-contract-or-private-offer]]
+=== 연간 계약 또는 개별 제안 전환
+
+.단계
+. NSL을 통해 Cloud Volumes ONTAP Essentials에 대한 교체 또는 변경 비공개 제안을 받으십시오. NetApp 계정 담당 팀에 문의하십시오.
+. 새 제안을 수락하고, 새 구독을 활성화하며, NSL 구독을 콘솔 계정과 연결하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-private-aws.html#accept-the-private-offer-in-the-aws-marketplace-portal["Licenses and subscriptions: AWS Marketplace 비공개 오퍼 수락 및 구성"^]을(를) 참조하십시오.
+. 과금 방식을 Professional에서 Essentials로 변경하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-capacity-licenses.html#change-charging-methods["Licenses and subscriptions: 요금 청구 방식 변경"^]을(를) 참조하십시오.
+. NSL 구독을 Console 계정과 연결합니다.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: 콘솔 계정에 구독 연결"^]을 참조하십시오.
+. 요금 청구 및 결제 설정을 확인하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-billing-preferences.html#flexible-billing-for-cloud-volumes-ontap-and-data-services-in-aws["Licenses and subscriptions: AWS의 Cloud Volumes ONTAP 및 데이터 서비스에 대한 유연한 요금 청구"^]을(를) 참조하십시오.
+. 더 이상 필요하지 않은 경우 NIS 구독을 제거하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-subscriptions.html["Licenses and subscriptions: 구독 제거"^]을(를) 참조하십시오.
+
+
+
+
+[[troubleshooting]]
+== 문제 해결
+
+다음과 같은 문제가 발생했을 때 수행해야 할 작업을 알아보십시오:
+
+
+
+[[you-have-a-cloud-volumes-ontap-professional-package]]
+=== 귀하는 Cloud Volumes ONTAP Professional 패키지를 보유하고 있습니다.
+
+Cloud Volumes ONTAP 구독을 보유하고 있고 NSL로 전환하려는 경우, Professional에서 Essentials로의 전환만 지원됩니다. Professional 기능 사용을 중단하고 Essentials로 전환하려면 결제 방식을 Professional에서 Essentials로 변경해야 합니다:
+
+https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-capacity-licenses.html#change-charging-methods["Licenses and subscriptions: 요금 청구 방식 변경"^].
+
+
+
+[[systems-use-professional-packages-even-after-nsl-subscription]]
+=== 시스템은 NSL 구독 후에도 Professional 패키지를 사용합니다
+
+이러한 동작은 예상된 것입니다. NSL은 Essentials 라이선스 패키지만 지원합니다. 다음 중 하나를 수행하십시오.
+
+* 과금 방식을 Professional에서 Essentials로 변경하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-capacity-licenses.html#change-charging-methods["Licenses and subscriptions: 요금 청구 방식 변경"^]을(를) 참조하십시오.
+* NIS 구독을 통해 프로페셔널 패키지에 대한 청구를 계속 진행하십시오.
+
+
+
+
+[[you-use-backup-and-recovery-or-data-services-and-want-to-move-to-nsl]]
+=== 백업 및 복구 또는 데이터 서비스를 사용 중이며 NSL로 이전하려는 경우
+
+멀티 구독 모델에서 Backup and Recovery 또는 데이터 서비스에는 NIS 구독을 계속 사용하고 Cloud Volumes ONTAP에는 NSL 구독을 사용하십시오.  https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-billing-preferences.html["Licenses and subscriptions: 결제 설정 관리"^]을 참조하십시오.

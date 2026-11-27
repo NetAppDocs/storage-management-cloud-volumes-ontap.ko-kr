@@ -4,7 +4,7 @@ permalink: task-enabling-private-link.html
 keywords: azure private link, private link connection, private link to storage, service endpoints, enable service endpoint, disable private link 
 summary: Cloud Volumes ONTAP 연결된 스토리지 계정에 연결하기 위해 Azure Private Link를 사용합니다.  필요한 경우 Azure Private Links를 비활성화하고 대신 서비스 엔드포인트를 사용할 수 있습니다. 
 ---
-= Cloud Volumes ONTAP 시스템에 Azure Private Link 또는 서비스 엔드포인트 사용
+= Cloud Volumes ONTAP에서 Azure Private Link 또는 서비스 엔드포인트 사용
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

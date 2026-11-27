@@ -4,7 +4,7 @@ permalink: task-azure-prevent-freeze.html
 keywords: Azure, maintenance event, HA, takeover, giveback, freeze, disruption 
 summary: Cloud Volumes ONTAP HA 쌍에 대한 자동 테이크오버 및 반환을 억제하여 Azure 유지 관리 중 중단을 방지하십시오. 
 ---
-= Azure 유지 관리 중 Cloud Volumes ONTAP HA 쌍의 중단을 방지합니다.
+= Cloud Volumes ONTAP HA 쌍에 대한 Azure 유지 관리 중단을 방지합니다.
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

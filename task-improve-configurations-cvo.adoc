@@ -4,7 +4,7 @@ permalink: task-improve-configurations-cvo.html
 keywords: improve configurations, optimize configurations, implement best practices, well-architected file system, Cloud Volumes ONTAP, Microsoft Azure 
 summary: 잘 설계된 대시보드는 Cloud Volumes ONTAP 구성을 스캔하여 운영 우수성을 달성하는 데 도움이 되는 통찰력과 권장 사항을 제공합니다. 
 ---
-= Workload Factory를 사용하여 Azure의 Cloud Volumes ONTAP 구성을 개선하십시오
+= Workload Factory를 사용하여 Azure에서 Cloud Volumes ONTAP 구성을 개선하십시오.
 :allow-uri-read: 
 :icons: font
 :imagesdir: ./media/

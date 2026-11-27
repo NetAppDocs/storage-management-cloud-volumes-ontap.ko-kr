@@ -4,7 +4,7 @@ permalink: concept-gcp-image-verification.html
 keywords: Google Cloud, image, VHD, image signature file, 
 summary: Google Cloud 이미지 파일 서명 파일을 확인합니다. 
 ---
-= Cloud Volumes ONTAP 에서 Google Cloud 이미지가 검증되는 방식을 알아보세요.
+= Cloud Volumes ONTAP이 Google Cloud 이미지를 검증하는 방법을 알아보세요.
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

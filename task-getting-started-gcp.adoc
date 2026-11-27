@@ -4,7 +4,7 @@ permalink: task-getting-started-gcp.html
 keywords: google cloud platform, gcp, cloud manager, deploy the Console, launch the Console, create the Console, getting started, networking, gcp networking, service account, tiering, data tiering, bucket, fabricpool, cloud backup, storage access key, gcp role, role, iam role, permissions, gcp permissions, cloud backup, the Console 
 summary: 몇 단계만 거치면 Google Cloud에서 Cloud Volumes ONTAP을 시작할 수 있습니다. 
 ---
-= Google Cloud에서 Cloud Volumes ONTAP 배포 개요
+= Google Cloud에서 Cloud Volumes ONTAP 시작하기
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

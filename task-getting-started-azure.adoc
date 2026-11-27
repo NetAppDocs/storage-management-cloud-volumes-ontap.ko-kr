@@ -4,7 +4,7 @@ permalink: task-getting-started-azure.html
 keywords: microsoft, azure, netapp, data fabric, hybrid cloud, cloud, public cloud, networking, marketplace, virtual machine, vnet, quick, getting started, install, installing, deploy, deploying, setup, setting up, launching, requirements, prerequisites, cloud central, permissions, custom role, role, json, permissions, virtual machine, connectivity, internet, outbound, endpoint, connection, networks, vpn, replicating, policy, iam, setupasservice, sign up, cloud manager, BlueXP, cloud volumes ontap, cloud ontap, subscription, create 
 summary: 몇 단계만 거치면 Azure용 Cloud Volumes ONTAP 시작할 수 있습니다. 
 ---
-= Azure에서 Cloud Volumes ONTAP 배포 개요
+= Azure에서 Cloud Volumes ONTAP 시작하기
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

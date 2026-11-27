@@ -4,7 +4,7 @@ permalink: task-moving-resource-groups-azure.html
 keywords: move resource groups, azure, remove system, resource groups, azure console, Azure subscriptions 
 summary: Cloud Volumes ONTAP Azure 리소스 그룹 이동을 지원하지만 워크플로는 Azure 콘솔에서만 발생합니다. 
 ---
-= Azure 콘솔에서 Cloud Volumes ONTAP 대한 Azure 리소스 그룹 이동
+= Azure에서 Cloud Volumes ONTAP 리소스 그룹을 이동합니다
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

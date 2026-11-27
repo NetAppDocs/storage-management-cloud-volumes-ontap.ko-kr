@@ -4,7 +4,7 @@ permalink: task-setting-up-gcp-encryption.html
 keywords: encryption, gcp, encryption key, permissions, customer-managed, gcpencryption 
 summary: Google Cloud Storage는 디스크에 쓰기 전에 항상 데이터를 암호화하지만, Console API를 사용하면 고객 관리 암호화 키를 사용하는 Cloud Volumes ONTAP 시스템을 만들 수 있습니다.  이러한 키는 Cloud Key Management Service를 사용하여 GCP에서 생성하고 관리하는 키입니다. 
 ---
-= Cloud Volumes ONTAP 에서 고객 관리 암호화 키 사용
+= Cloud Volumes ONTAP에서 고객 관리 암호화 키 사용
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

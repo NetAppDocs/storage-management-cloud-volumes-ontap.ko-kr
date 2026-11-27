@@ -4,7 +4,7 @@ permalink: task-enable-cluster-encryption.html
 keywords: Backend cluster network encryption, encryption, security, TLS, IPsec, CSM, kTLS, backend encryption 
 summary: ONTAP IPsec으로 보호되지 않는 Cloud Volumes ONTAP 클러스터 트래픽을 보호하려면 백엔드 클러스터 네트워크 암호화를 활성화하십시오. 
 ---
-= Azure 및 Google Cloud에서 Cloud Volumes ONTAP에 대한 백엔드 클러스터 네트워크 암호화를 활성화합니다.
+= Cloud Volumes ONTAP의 백엔드 클러스터 네트워크 암호화 활성화
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
