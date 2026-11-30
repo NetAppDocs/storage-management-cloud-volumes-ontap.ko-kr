@@ -479,7 +479,14 @@ VM 변형과 각 변형에서 지원하는 LSSD 개수를 알아보려면 다음
 
 Google Cloud 지역 지원에 대한 자세한 내용은 https://www.netapp.com/cloud-volumes-ontap/supported-regions/["Cloud Volumes 글로벌 지역"^]를 참조하십시오.
 
-.관련 링크
+
+NOTE: 데이터 상주 요건을 충족하기 위해 데이터 경계를 사용하는 경우 추가적인 지역 제한 사항이 적용됩니다. 자세한 내용은 link:task-data-boundary-gcp.html["Google Cloud 데이터 경계를 사용하여 Cloud Volumes ONTAP 구성"]을(를) 참조하십시오.
+
+
+
+[[more-information]]
+== 더 많은 정보
+
 * https://cloud.google.com/compute/docs/disks/["Google Cloud 문서: 스토리지 옵션"^]
 * https://cloud.google.com/compute/docs/general-purpose-machines#n1_machines["Google Cloud 문서: N1 시리즈 범용 머신 유형"^]
 * https://cloud.google.com/compute/docs/general-purpose-machines#n2_series["Google Cloud 문서: N2 시리즈 범용 머신 유형"^]

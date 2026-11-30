@@ -39,6 +39,9 @@ Google Cloud에서 단일 노드 구성이나 HA 쌍으로 Cloud Volumes ONTAP �
 +
 link:task-set-up-licensing-google.html["라이선싱 설정 방법 알아보기"] .
 
+
+
+[[APIs]]
 * Google Cloud API는 다음과 같아야 합니다. https://cloud.google.com/apis/docs/getting-started#enabling_apis["프로젝트에서 활성화됨"^] :
 +
 ** 클라우드 배포 관리자 V2 API
@@ -49,6 +52,9 @@ link:task-set-up-licensing-google.html["라이선싱 설정 방법 알아보기"
 
 
 
+
+
+IMPORTANT: 데이터 상주 요건을 충족하기 위해 데이터 경계를 사용하는 경우 추가적인 지역, API, 구성 및 서비스 계정 요건이 있습니다. 자세한 내용은 link:task-data-boundary-gcp.html["Google Cloud Data Boundary를 사용하여 Cloud Volumes ONTAP 구성"]을(를) 참조하십시오.
 
 
 

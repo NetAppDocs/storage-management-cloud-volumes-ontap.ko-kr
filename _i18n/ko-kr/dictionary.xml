@@ -3333,28 +3333,23 @@
   <block id="3e8b47785f552431be7d4d61362e07a5" category="paragraph">콘솔을 사용하면 Cloud Volumes ONTAP 에 대한 쓰기 속도 설정을 선택할 수 있습니다.  쓰기 속도를 선택하기 전에 일반 설정과 높은 설정의 차이점, 높은 쓰기 속도를 사용할 때의 위험과 권장 사항을 이해해야 합니다. <block ref="12222f10612c9f092ca31c9e99478649" category="inline-link-macro-rx"></block> .</block>
   <block id="6041ebe08ed919c9bb3702d66b612be1" category="paragraph">ONTAP 에는 필요한 총 저장 용량을 줄일 수 있는 여러 가지 저장 효율성 기능이 포함되어 있습니다.  콘솔에서 볼륨을 생성할 때 이러한 기능을 활성화하는 프로필이나 비활성화하는 프로필을 선택할 수 있습니다.  어떤 프로필을 사용할지 결정하는 데 도움이 되도록 이러한 기능에 대해 자세히 알아보세요.</block>
   <block id="5f0f6a263ce31d73e1f0d174cdeb2712" category="paragraph">NetApp 스토리지 효율성 기능은 다음과 같은 이점을 제공합니다.</block>
-  <block id="a89897d61f59af926b4d06d06e8b2884" category="summary">Cloud Volumes ONTAP 배포할 때 워크로드 요구 사항에 맞는 사전 구성된 시스템을 선택하거나 고유한 구성을 만들 수 있습니다.  원하는 구성을 선택하는 경우, 사용 가능한 옵션을 이해해야 합니다.</block>
   <block id="70cc6814c68e3ce95f7b70c2f1ea3e9d" category="paragraph">Google Cloud에 Cloud Volumes ONTAP 배포하는 경우 워크로드 요구 사항에 맞는 미리 구성된 시스템을 선택하거나 고유한 구성을 만들 수 있습니다.  원하는 구성을 선택하는 경우, 사용 가능한 옵션을 이해해야 합니다.</block>
   <block id="f1e89d709c35aed2650bbf12a55f1ba1" category="list-text"><block ref="f1e89d709c35aed2650bbf12a55f1ba1" category="inline-link-macro-rx"></block></block>
   <block id="18ff4ec9e6259918d45028a5d6040d91" category="section-title">지원되는 머신 유형을 선택하세요</block>
   <block id="64efea6517490623e51052b533085d96" category="paragraph">Cloud Volumes ONTAP 선택한 라이선스 유형에 따라 여러 가지 머신 유형을 지원합니다.</block>
-  <block id="d1d964d1db8731b3b8174fa845b85de0" category="paragraph">Cloud Volumes ONTAP 시스템의 크기를 조정하면 성능 및 용량 요구 사항을 충족하는 데 도움이 될 수 있습니다.  머신 유형, 디스크 유형 및 디스크 크기를 선택할 때 몇 가지 핵심 사항을 알아야 합니다.</block>
   <block id="3ea4bf9da7622edeeae1bf80e9c5cded" category="list-text">기계 유형</block>
   <block id="33163c406a5fa4e618c360f9d6a2cf33" category="paragraph">자세한 내용은 다음을 참조하세요.</block>
   <block id="81aeb0f42709dc6b02c7b6a3dc77c5fc" category="list-text">Cloud Volumes ONTAP 에 대한 볼륨을 생성할 때 Cloud Volumes ONTAP 디스크에 사용하는 기본 클라우드 스토리지를 선택해야 합니다.  디스크 유형은 다음 중 하나일 수 있습니다.</block>
   <block id="c9f5fb49e1accd9e04bbc9f8698a138d" category="list-text">_영역별 SSD 영구 디스크_: SSD 영구 디스크는 높은 속도의 무작위 IOPS가 필요한 워크로드에 가장 적합합니다.</block>
   <block id="04cc1a164487ea3f644d6e322c5bb9ad" category="list-text">_영역별 균형 지속 디스크_: 이러한 SSD는 GB당 더 낮은 IOPS를 제공하여 성능과 비용의 균형을 맞춥니다.</block>
-  <block id="8547d86d311be29912c3a5776b5c6d37" category="list-text">_영역별 표준 영구 디스크_ : 표준 영구 디스크는 경제적이며 순차적 읽기/쓰기 작업을 처리할 수 있습니다.</block>
   <block id="95613450e4eb651fdb31145ab9ad324d" category="inline-link">Google Cloud 문서: 영역별 영구 디스크(표준 및 SSD)</block>
   <block id="c091d52d01449012f33f4f993b41417d" category="paragraph">자세한 내용은 다음을 참조하세요.<block ref="61c2f059d82ddc0e246df7b9944d49f4" category="inline-link-rx"></block> .</block>
-  <block id="11d38a7256d0d4fd2244af8df450a246" category="list-text">Cloud Volumes ONTAP 시스템을 배포할 때 초기 디스크 크기를 선택해야 합니다.  그 후에는 NetApp Console 사용하여 시스템 용량을 관리할 수 있지만 직접 집계를 구축하려는 경우 다음 사항에 유의하세요.</block>
   <block id="e09827c232da4088f2ed4f8d307efa73" category="list-text">성능을 고려하면서 필요한 공간을 결정하세요.</block>
   <block id="3971baa53a59408437ace32571214622" category="list-text">영구 디스크의 성능은 디스크 크기와 시스템에서 사용 가능한 vCPU 수에 따라 자동으로 확장됩니다.</block>
   <block id="e7da4e1e24ab1e3a4e2e84b0ea38db62" category="list-text"><block ref="e7da4e1e24ab1e3a4e2e84b0ea38db62" category="inline-link-rx"></block></block>
   <block id="23c833d7eb89f871c96ceecdb7bc4770" category="inline-link">Google Cloud 설명서: 영구 디스크 및 로컬 SSD 성능 최적화</block>
   <block id="d29db19a7031b577f72b1a54c1c332f9" category="list-text"><block ref="d29db19a7031b577f72b1a54c1c332f9" category="inline-link-rx"></block></block>
   <block id="355d42a7e00bcba864628f034b15cddb" category="inline-link-macro">Google Cloud에서 Cloud Volumes ONTAP 시스템 데이터의 기본 디스크 보기</block>
-  <block id="a4f07a5384bf6c0ff50811b7cfdaf1a5" category="paragraph">Google Cloud Compute Engine은 리소스 사용에 할당량을 적용하므로 Cloud Volumes ONTAP 배포하기 전에 한도에 도달하지 않았는지 확인해야 합니다.</block>
   <block id="0708e6ef30240c1f7018e5cefe7026d8" category="paragraph">*단일 노드 시스템에 대한 네트워크 정보*</block>
   <block id="b3ff996fe5c77610359114835baf9b38" category="cell">존</block>
   <block id="db2c433819a1360bb1c3610a9817cabc" category="cell">VPC 네트워크</block>
@@ -3368,7 +3363,6 @@
   <block id="16d02e57fc208d2c24b3f5cd7527e48d" category="cell">VPC-2 및 서브넷</block>
   <block id="f842fc334f5bc052d81236c37c753259" category="cell">VPC-3 및 서브넷</block>
   <block id="2d4d84f16138a9fb32b47976a72ec863" category="paragraph">*단일 존의 HA 쌍에 대한 네트워크 정보*</block>
-  <block id="7669beb3752fde839271f735bd3fd173" category="paragraph">콘솔을 사용하면 Google Cloud의 고가용성(HA) 쌍을 제외하고 Cloud Volumes ONTAP 에 대한 쓰기 속도 설정을 선택할 수 있습니다.  쓰기 속도를 선택하기 전에 일반 설정과 높은 설정의 차이점, 높은 쓰기 속도를 사용할 때의 위험과 권장 사항을 이해해야 합니다. <block ref="12222f10612c9f092ca31c9e99478649" category="inline-link-macro-rx"></block> .</block>
   <block id="72d7d9fbd92253175591abfdb19dc6a1" category="summary">AWS에 Cloud Volumes ONTAP 배포하는 경우 워크로드 요구 사항에 맞는 미리 구성된 시스템을 선택하거나 고유한 구성을 만들 수 있습니다.  원하는 구성을 선택하는 경우, 사용 가능한 옵션을 이해해야 합니다.</block>
   <block id="b2908e7df27905e20924b93b3ff0b803" category="list-text"><block ref="b2908e7df27905e20924b93b3ff0b803" category="inline-link-macro-rx"></block></block>
   <block id="77ccb62da3cbac8ecfb3dcda7b4635b9" category="inline-link">AWS 설명서: 리전을 활성화하는 방법 알아보기</block>
@@ -8095,9 +8089,7 @@
   <block id="99cce062974117a24e6e5bcfc4f1692c" category="list-text">Ubuntu 26.04 LTS Minimal (ubuntu-2604-resolute-amd64)</block>
   <block id="4318c964caa16790a31778fd2da5e0c0" category="list-text">다운로드한 파일의 압축을 해제합니다:<block ref="555b90a4c7bdb6bc696ca4ddf5851d9d" prefix=" " category="inline-code"></block></block>
   <block id="d60ee8fac4079eb02d49ccc8570fc702" category="inline-link-macro">지원되는 머신 유형</block>
-  <block id="f26d5064ec18d8e9da84fafc14be3b79" category="list-text"><block ref="d02d1012f2c7f92c58fe94fc7a292e80" category="inline-link-macro-rx"></block>을(를) 확인한 다음 지원되는 각 머신 유형에 대한 Google의 세부 정보를 검토하십시오. 워크로드 요구사항을 해당 머신 유형의 vCPU 수 및 메모리에 맞추십시오. 각 CPU 코어는 네트워킹 성능을 향상시킨다는 점에 유의하십시오.</block>
   <block id="980c8d10db9dd7afd1be2c2d714209b7" category="inline-link">Google 문서: 머신 제품군 리소스 및 비교 가이드</block>
-  <block id="8593c47ecdfcf05e8314769a560926d4" category="paragraph">자세한 내용은 <block ref="4bd1c6385a41aa2d1c999a581cc60291" category="inline-link-rx"></block>을(를) 참조하십시오.</block>
   <block id="3f4b66209ddd98ebf65e20ac1181e10e" category="summary">빠른 생성을 사용하여 Google Cloud에 Cloud Volumes ONTAP을 단일 노드 시스템 또는 HA 쌍으로 배포하십시오.</block>
   <block id="748c6018a91f0b297eabca93441b2135" category="paragraph">AWS의 Cloud Volumes ONTAP에서 사용할 라이선스 옵션을 결정한 후, 새 시스템을 생성할 때 해당 옵션을 선택할 수 있도록 몇 가지 설정 단계를 완료하십시오.</block>
   <block id="37a87acf3f8a30eae834a071d9ed696f" category="paragraph">NetApp에서 구매한 라이선스가 항상 먼저 청구되지만, 라이선스 용량을 초과하거나 라이선스 기간이 만료되면 시간당 마켓플레이스 요금으로 청구됩니다.</block>
@@ -8423,4 +8415,53 @@
   <block id="357be4e47fe6e7132dca092006062510" category="paragraph"><block ref="357be4e47fe6e7132dca092006062510" category="inline-image-macro-rx" type="image"></block></block>
   <block id="848755f433bd66788db4d5c6e554252d" category="paragraph">이는 시스템에서 생성된 ID로, 사용자의 이메일 주소와 연결됩니다. *NSS 관리* 페이지의 <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 메뉴에서 사용자의 이메일 주소를 확인할 수 있습니다.</block>
   <block id="5c680c883d2069f8039766ada41f7c1f" category="list-text">로그인 자격 증명 토큰을 갱신해야 하는 경우 <block ref="6a3f89871d33c6cbc194f4f6a8275a65" category="inline-image-macro-rx" type="image"></block> 메뉴에 *자격 증명 업데이트* 옵션이 있습니다.</block>
+  <block id="76e7114bbd4bbbfa4dcbb7eb3c070297" category="doc">Google Cloud 데이터 경계 지원</block>
+  <block id="a3306500236d8c4b87be6f2ae7785cf8" category="paragraph">이제 Assured Workloads 제어 패키지 거버넌스 기반의 Google Cloud 프로젝트에 Cloud Volumes ONTAP을 배포할 수 있습니다. 그러면 Cloud Volumes ONTAP 워크로드는 조직에서 다른 Google Cloud 워크로드에 적용하는 것과 동일한 데이터 상주 및 액세스 제어 환경에서 작동합니다.</block>
+  <block id="34c4b27807bf06ad195899472dcd9dea" category="paragraph">Cloud Volumes ONTAP은 현재 EU 데이터 경계 제어 패키지를 지원합니다.</block>
+  <block id="3cceaca2968cc6e89cf5ca127089fa5c" category="paragraph">데이터 경계 지원은 새로운 Cloud Volumes ONTAP 라이선스 또는 기능 사용료를 발생시키지 않습니다. 기존 Cloud Volumes ONTAP 라이선스 및 Google Cloud 인프라 사용료는 계속 적용됩니다. Google은 Assured Workloads 라이선스 및 지원 조건을 별도로 관리합니다.</block>
+  <block id="1de74b7685e7aad23258e625cc681a0d" category="inline-link-macro">Google Cloud 데이터 경계로 Cloud Volumes ONTAP 구성</block>
+  <block id="b6b2402d997efaac3060807bba3af979" category="paragraph">자세한 내용은 <block ref="1f2f33fb24c0e296fb8e52684f3b238e" category="inline-link-macro-rx"></block>를 참조하십시오.</block>
+  <block id="4d7a38c57efc76f750ecf6d89b087118" category="inline-link-macro">Google Cloud 데이터 경계를 사용하여 Cloud Volumes ONTAP 구성</block>
+  <block id="fdb54321fdef1bcc034d44eee0cafa4f" category="admonition">데이터 상주 요건을 충족하기 위해 데이터 경계를 사용하는 경우 추가적인 지역 제한 사항이 적용됩니다. 자세한 내용은 <block ref="68160854bd1c80ae69aa08a9be2ec64e" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="63ad033240f9ba811df12a939b016a22" category="summary">데이터 상주 및 액세스 제어 요구 사항을 충족하려면 Assured Workloads 제어 패키지 거버넌스 기반의 Google Cloud 프로젝트에 Cloud Volumes ONTAP을 배포하십시오.</block>
+  <block id="efcb50bb3772f3917bcceb1160a50b5e" category="paragraph">조직에 데이터 상주 및 액세스 제어와 관련된 규정 요구 사항이 있는 경우, Assured Workloads 제어 패키지 거버넌스 기반의 Google Cloud 프로젝트에 Cloud Volumes ONTAP을 배포할 수 있습니다. Assured Workloads 제어 패키지를 사용하면 데이터는 프로젝트 및 사용자가 선택한 리전에 유지됩니다(단, 리전 간 복제를 구성한 경우는 제외). Cloud Volumes ONTAP은 Assured Workloads 조직 정책이 적용되는 리전에만 노드, 디스크 및 티어링 버킷을 배포합니다.</block>
+  <block id="438eaf65e9a2e821d96a327ee9ac1caa" category="paragraph">Google Cloud 데이터 경계 지원은 Cloud Volumes ONTAP 라이선스 또는 기능 사용료를 추가하지 않습니다. Cloud Volumes ONTAP 라이선스 및 Google Cloud 인프라 사용료는 계속 적용됩니다. Google은 Assured Workloads 라이선스 및 지원 조건을 별도로 관리합니다. Google Cloud KMS 고객 관리 키 또는 KMIP를 통한 외부 키 관리자를 사용하는 경우 암호화 키를 직접 관리하게 됩니다.</block>
+  <block id="cb04c05d922798f7fc7ffac354262d50" category="section-title">지원되는 제어 패키지</block>
+  <block id="80e76c36ad0b2ba1241a4cb9161a8802" category="inline-link-macro">EU 데이터 경계 제어 패키지</block>
+  <block id="ba6751086957e48cfa36760678764756" category="paragraph">현재 Cloud Volumes ONTAP은 <block ref="66f031d586448aae22c705734a564428" category="inline-link-macro-rx"></block>을(를) 지원합니다. 배포 환경이 EU 경계 제어 패키지에 포함된 지역과 일치하는지 확인하십시오.</block>
+  <block id="d08ccf52b4cdd08e41cfb99ec42e0b29" category="section-title">권한</block>
+  <block id="9ca62ff177dc3fed77268c23def89f8f" category="list-text">Deployment Manager API를 비활성화합니다.</block>
+  <block id="f7a54ae1c15cb2ad5e97a40db91f9f57" category="inline-link-macro">서비스 계정</block>
+  <block id="7f3189cf4584c08ed8ec38aae584307a" category="list-text"><block ref="5098497bace6478d48ceed56aaef2bbe" category="inline-link-macro-rx"></block>에서 Deployment Manager IAM 권한을 모두 제거하십시오.</block>
+  <block id="d3846482b7a5f3467b05518965422219" category="inline-link-macro">Google Cloud 권한</block>
+  <block id="b802a24e8f896b774e161621d93e206f" category="admonition">필요한 서비스 계정 권한을 검토하려면 <block ref="4f6e5ae613a1ebcc913b95582f6cd2aa" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="ff31982aef870d546d52f49bb30ef34b" category="section-title">배포 요구 사항</block>
+  <block id="2cf443326183269cf34d1fbfa8f27aae" category="paragraph">고객 관리 암호화 키를 사용하는 경우, 데이터 경계에 대해 지원되는 리전에 Cloud KMS 링을 프로비저닝하고 Cloud Volumes ONTAP 서비스 계정에 액세스 권한을 부여해야 합니다. 자세한 내용은 <block ref="f5927c8626ee64605d022f2af38f0ef8" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="431a986a6fc9ef4774346ecf26fddcdb" category="section-title">Assured Workloads 폴더 구성</block>
+  <block id="5caef427a1a8b03e9975a52855fde10d" category="inline-link-macro">새로운 Assured Workloads 폴더를 생성하세요</block>
+  <block id="cbbf73bee810ba5424d3d5700441a3c9" category="paragraph">Google Cloud용 Cloud Volumes ONTAP 배포에 데이터 경계를 구성하려면 Assured Workloads 폴더를 생성하십시오. 해당 폴더의 프로젝트에서 제어 패키지가 허용하는 리전에 Cloud Volumes ONTAP을 배포하십시오. 자세한 내용은 <block ref="5073fd5e45b011eaed5fd57e9022e962" category="inline-link-macro-rx"></block> 참조하십시오.</block>
+  <block id="4b057699d1a7c2d1e82719f1282a2ef5" category="paragraph">Google Cloud는 해당 폴더의 프로젝트에 대해 허용된 지역 및 서비스 등 패키지의 제어를 적용합니다. 네트워크, 암호화 키 및 액세스 구성은 경계 및 허용된 지역 내에 유지되어야 합니다.</block>
+  <block id="a2a2162c2b442602900e488fc6ecbedc" category="inline-link-macro">Google Cloud 데이터 경계</block>
+  <block id="d9032812b5c59a15aac2dad771e946b1" category="list-text"><block ref="d9032812b5c59a15aac2dad771e946b1" category="inline-link-macro-rx"></block></block>
+  <block id="5073fd5e45b011eaed5fd57e9022e962" category="list-text"><block ref="5073fd5e45b011eaed5fd57e9022e962" category="inline-link-macro-rx"></block></block>
+  <block id="5b77fb1a990fdf84a9316de6ea1967b8" category="list-text"><block ref="5b77fb1a990fdf84a9316de6ea1967b8" category="inline-link-macro-rx"></block></block>
+  <block id="06a62ff106957757a2928a7c710d7365" category="list-text"><block ref="06a62ff106957757a2928a7c710d7365" category="inline-link-macro-rx"></block></block>
+  <block id="3d02e585e29b663a54751b145e488e87" category="inline-link-macro">Google Cloud에서 서비스 계정에 대한 액세스 관리</block>
+  <block id="811b5410f04cb63acf19802dbc7556ea" category="list-text"><block ref="811b5410f04cb63acf19802dbc7556ea" category="inline-link-macro-rx"></block></block>
+  <block id="4f6e5ae613a1ebcc913b95582f6cd2aa" category="list-text"><block ref="4f6e5ae613a1ebcc913b95582f6cd2aa" category="inline-link-macro-rx"></block></block>
+  <block id="f04f33e0657f5318de89aa8c64012174" category="inline-link-macro">Google Cloud Data Boundary를 사용하여 Cloud Volumes ONTAP 구성</block>
+  <block id="78d804c28f4ada995c91d0b662405aa2" category="admonition">데이터 상주 요건을 충족하기 위해 데이터 경계를 사용하는 경우 추가적인 지역, API, 구성 및 서비스 계정 요건이 있습니다. 자세한 내용은 <block ref="9a299611a192b9540ce49437967a290f" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="056b618eeb43cf858fe63216e52b5ee9" category="summary">라이선스, 지역, 머신 유형, 디스크 유형 및 크기, 쓰기 속도 및 볼륨 사용 프로필을 선택하여 Google Cloud에서 Cloud Volumes ONTAP 구성을 계획하십시오.</block>
+  <block id="9a62c9d90ce45a022759433755690889" category="admonition">Google Cloud Data Boundary를 사용하는 경우 추가적인 지역 제한이 적용됩니다. 자세한 내용은 <block ref="68160854bd1c80ae69aa08a9be2ec64e" category="inline-link-macro-rx"></block>을(를) 참조하십시오.</block>
+  <block id="99d92d5a83c21691f0b21aaa73b94f52" category="paragraph">Cloud Volumes ONTAP 시스템의 원시 용량 제한은 라이선스에 따라 결정됩니다. 추가적인 제한 사항은 애그리게이트 및 볼륨의 크기에 영향을 미칩니다. 구성을 계획할 때 이러한 제한 사항을 고려하십시오.</block>
+  <block id="dfbedb291dc8c786f9517b86a0f2a375" category="paragraph">Cloud Volumes ONTAP 시스템의 크기를 조정하면 성능 및 용량 요구 사항을 충족하는 데 도움이 될 수 있습니다. 머신 유형, 디스크 유형 및 디스크 크기를 선택할 때 몇 가지 핵심 사항을 염두에 두십시오.</block>
+  <block id="162b9d2cee0e1fe99a432f8520c5e919" category="list-text"><block ref="d02d1012f2c7f92c58fe94fc7a292e80" category="inline-link-macro-rx"></block>을(를) 살펴본 다음 지원되는 각 머신 유형에 대한 Google의 세부 정보를 검토하십시오. 워크로드 요구사항을 머신 유형의 vCPU 수 및 메모리에 맞추십시오. 각 CPU 코어는 네트워킹 성능을 향상시킨다는 점에 유의하십시오.</block>
+  <block id="6b00c165d88d037066a30098a27eedb6" category="paragraph">자세한 내용은<block ref="4bd1c6385a41aa2d1c999a581cc60291" category="inline-link-rx"></block>을 참조하십시오.</block>
+  <block id="b9988fd2756004d38e0f1aec27508c54" category="list-text">_존별 표준 영구 디스크_: 표준 영구 디스크는 경제적이며 순차적인 읽기/쓰기 작업을 처리할 수 있습니다.</block>
+  <block id="25b3b52be1feea57808ede9d6dfe518b" category="list-text">Cloud Volumes ONTAP 시스템을 배포할 때 초기 디스크 크기를 선택해야 합니다. 그 후에 NetApp Console에서 시스템 용량을 관리하도록 할 수 있지만, 직접 애그리게이트를 구성하려면 다음 사항에 유의해야 합니다.</block>
+  <block id="354ac5e155e7cd43f454997fea669114" category="paragraph">사용자 데이터용 스토리지 외에도 콘솔은 Cloud Volumes ONTAP 시스템 데이터(부팅 데이터, 루트 데이터, 코어 데이터 및 NVRAM)를 위한 클라우드 스토리지도 구매합니다. 계획 수립에 도움이 되도록 Cloud Volumes ONTAP을 배포하기 전에 다음 세부 정보를 검토하십시오.</block>
+  <block id="411699cb353c2b3690082b66eb19a30b" category="paragraph">Google Cloud Compute Engine은 리소스 사용량에 할당량을 적용하므로 Cloud Volumes ONTAP을 배포하기 전에 한도에 도달하지 않았는지 확인해야 합니다.</block>
+  <block id="c047282af1fbc7c465d648951aecb7e4" category="paragraph">콘솔을 사용하면 Google Cloud의 고가용성(HA) 쌍을 제외한 Cloud Volumes ONTAP의 쓰기 속도 설정을 선택할 수 있습니다. 쓰기 속도를 선택하기 전에 일반 설정과 고속 설정의 차이점, 고속 쓰기 속도 사용 시의 위험 및 권장 사항을 숙지하십시오. <block ref="12222f10612c9f092ca31c9e99478649" category="inline-link-macro-rx"></block>.</block>
+  <block id="90ceac0af0bf2412e854b9a7e499c868" category="section-title">2026년 11월 30일</block>
+  <block id="58ac139fcc18efc520c868ff99b7f3c2" category="sidebar">Cloud Volumes ONTAP 및 Google Cloud 데이터 경계</block>
 </blocks>
