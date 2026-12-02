@@ -6152,8 +6152,6 @@
   <block id="54fe37b73954e37cae21db9bbd66c952" category="inline-link">Cloud Volumes ONTAP 라이센스 옵션에 대해 알아보십시오</block>
   <block id="34076b805502c0cfbcd6caea2f061842" category="admonition">단일 노드 및 HA 구성에 대한 최대 시스템 용량 및 데이터 계층화 용량 제한에 대해서는 <block ref="23480a14d285390e1b7e1d67acd7bce6" category="inline-xref-macro-rx"></block>을 참조하십시오.</block>
   <block id="d9a17c1c9e8ef6866e4dbeef41c741b2" category="cell">인스턴스</block>
-  <block id="4f42986706a322f09678a2f25be54dd9" category="cell">노드당 최대 디스크 수</block>
-  <block id="a9b87ab892cc3b768d5fb6b4d85fcdd5" category="cell">디스크만 사용하는 최대 시스템 용량</block>
   <block id="92c56680c1760869861a8044ea57048a" category="cell">c5, m5 및 r5 인스턴스</block>
   <block id="3c59dc048e8850243be8079a5c74d079" category="cell">21</block>
   <block id="656b5219a3072e1d0ff3209fb7749f9b" category="cell">336 TiB</block>
@@ -6169,13 +6167,10 @@
   <block id="275e3ef1a302e67e93bcf0f30d566f74" category="inline-link">Cloud Volumes ONTAP에 추가 시스템 라이센스를 추가하는 방법에 대해 알아보십시오</block>
   <block id="de9d6749570efc87e63811b5947fc250" category="paragraph">AWS Secret Cloud 및 Top Secret Cloud 리전에서는 Cloud Volumes ONTAP 9.12.1부터 여러 노드 기반 라이센스 구매가 지원됩니다.</block>
   <block id="fff4bb20e652c529e2e22e76e56ed9b5" category="section-title">PAYGO Premium이 포함된 단일 노드</block>
-  <block id="ed25cf65ff8cb4908d3211e5fc114a11" category="cell">디스크 및 데이터 계층화를 사용한 최대 시스템 용량</block>
   <block id="40959eff270cd482e3813b16716a7ee3" category="cell">21 ^1^</block>
   <block id="c7867e37fc822edce03899d5be8cd610" category="cell">19 ^2^</block>
   <block id="64d21a165becbe18d275a66aac4f8e8e" category="list-text">21개의 데이터 디스크는 Cloud Volumes ONTAP의 _새로운_ 배포에 대한 제한입니다. 9.7 버전 이하로 생성된 시스템을 업그레이드하는 경우 해당 시스템은 22개의 디스크를 계속 지원합니다. 9.8 릴리스부터 코어 디스크가 추가됨에 따라 이러한 인스턴스 유형을 사용하는 새로운 시스템에서는 지원되는 데이터 디스크가 하나 줄어듭니다.</block>
   <block id="a9698a2172c5fcc72b7ecd7910403955" category="section-title">BYOL을 사용하는 단일 노드</block>
-  <block id="aaa9a5ed21c4e4c107aab47a353049bc" category="cell">하나의 라이센스로 최대 시스템 용량</block>
-  <block id="cabc996760a00c42a2b15b388054d050" category="cell">여러 라이센스를 사용한 최대 시스템 용량</block>
   <block id="bb49543449782c0f1b87b3ef8f49a6be" category="cell">*디스크만 해당*</block>
   <block id="e3185eb0708df4883935910ebf26f8db" category="cell">*디스크 + 데이터 계층화*</block>
   <block id="9010e525ec80d0fdea3d56191f64ce39" category="cell">2 PiB</block>
@@ -6203,10 +6198,6 @@
   <block id="3bf6fac8bc39cb7e3c1edfe9268b14b0" category="section-title">EC2 인스턴스 유형별 Storage VM 제한</block>
   <block id="a5b344442a7f99e2e79adb073bfb1038" category="paragraph">추가 스토리지 VM을 생성할 때는 포트 e0a에 프라이빗 IP 주소를 할당해야 합니다. 아래 표는 인터페이스당 최대 프라이빗 IP 수와 Cloud Volumes ONTAP 배포 후 포트 e0a에서 사용 가능한 IP 주소 수를 보여줍니다. 사용 가능한 IP 주소 수는 해당 구성의 최대 스토리지 VM 수에 직접적인 영향을 미칩니다.</block>
   <block id="a82d514a52f97758466710e041c313fc" category="paragraph">아래에 나열된 인스턴스는 c5, m5 및 r5 인스턴스 제품군용입니다.</block>
-  <block id="1366f0348bc5150f4bfb015f73007698" category="cell">인터페이스당 최대 프라이빗 IP</block>
-  <block id="9688398ca921459c2303ebcabfda2d4c" category="cell">배포 후 남은 IP ^1^</block>
-  <block id="1ae34ab0959fe294d48889700148877c" category="cell">관리 LIF가 없는 최대 스토리지 VM ^2,3^</block>
-  <block id="317581185520ee72d14e675ed1e0703f" category="cell">관리 LIF ^2,3^을 사용하는 최대 스토리지 VM</block>
   <block id="161facfac0bb1a5934d0e7a8ae4e3a53" category="cell">*단일 노드*</block>
   <block id="691f76c3ba9ed69ffe57b9a3ac0156a5" category="cell">*.xlarge</block>
   <block id="9bf31c7ff062936a96d3c8bd1f8f2ff3" category="cell">15</block>
@@ -6297,10 +6288,8 @@
   <block id="b0e0c6760d9a4298c0d0582142ffe301" category="list-text">디스크만 사용할 때와 디스크 및 콜드 데이터 계층화를 오브젝트 스토리지에 함께 사용할 때의 최대 시스템 용량을 확인할 수 있습니다.</block>
   <block id="e98bce0be8732d20b80eac572bcc68ff" category="list-text">관리형 디스크를 사용하는 단일 노드 및 HA 시스템은 디스크당 최대 32TiB의 용량을 지원합니다. 지원되는 디스크 수는 VM 크기에 따라 다릅니다.</block>
   <block id="2238d2bddb746e5efc3e1ffb351260bc" category="list-text">페이지 블롭을 사용하는 HA 시스템은 페이지 블롭당 최대 8TiB의 용량을 지원합니다. 지원되는 디스크 수는 VM 크기에 따라 다릅니다.</block>
-  <block id="35d763acd264e7f10fbf35d2da58bfe3" category="list-text">특정 VM 크기를 사용하는 단일 노드 시스템에 대해 명시된 896 TiB 디스크 기반 제한은 _테스트된_ 제한입니다.</block>
   <block id="d29b6be74fc4db7d655ea399e5f3cac6" category="admonition">단일 노드, 페이지 블롭이 있는 단일 가용성 영역의 HA 쌍, 공유 관리 디스크가 있는 단일 및 다중 가용성 영역의 HA 쌍에 대한 최대 시스템 용량 및 데이터 계층화 용량 제한은 <block ref="7184709fc91b33a5dc1db3aa29bb38fb" category="inline-xref-macro-rx"></block>을 참조하십시오.</block>
   <block id="50c51ed959c686d478aaf3f5e64ce255" category="cell">VM 크기</block>
-  <block id="1522e1d48d50a8b533ccfa8eeaad6405" category="cell">노드당 최대 데이터 디스크 수</block>
   <block id="6ea9ab1baa0efb9e19094440c317e21b" category="cell">29</block>
   <block id="33f66f5b18b24875dca7a81c8f84c5b9" category="cell">896 TiB</block>
   <block id="d5dcfd54bc69651d879cec73cf9d8daa" category="cell">DS5_v2</block>
@@ -6318,7 +6307,6 @@
   <block id="c9fd038ef1b0a4aff10de6acb165cc6e" category="cell">L8s_v3</block>
   <block id="4f6a4cbdaf08582b62aaf83ac3c3d326" category="cell">384 TiB</block>
   <block id="fe7277fe906097ba0e91ac3e22919a44" category="section-title">페이지 Blob이 있는 단일 가용성 영역의 HA 쌍 시스템</block>
-  <block id="7d77a94398a1ae91747e4416328465b2" category="cell">HA 쌍의 최대 데이터 디스크 수</block>
   <block id="53139a86c213c175cf03e2105471a8f1" category="cell">232 TiB</block>
   <block id="ee5716fafa3df5e3f684da403a479cf7" category="cell">488 TiB</block>
   <block id="0a789230ce14d85dfbfef0f49344f939" category="cell">104 TiB</block>
@@ -8464,4 +8452,27 @@
   <block id="c047282af1fbc7c465d648951aecb7e4" category="paragraph">콘솔을 사용하면 Google Cloud의 고가용성(HA) 쌍을 제외한 Cloud Volumes ONTAP의 쓰기 속도 설정을 선택할 수 있습니다. 쓰기 속도를 선택하기 전에 일반 설정과 고속 설정의 차이점, 고속 쓰기 속도 사용 시의 위험 및 권장 사항을 숙지하십시오. <block ref="12222f10612c9f092ca31c9e99478649" category="inline-link-macro-rx"></block>.</block>
   <block id="90ceac0af0bf2412e854b9a7e499c868" category="section-title">2026년 11월 30일</block>
   <block id="58ac139fcc18efc520c868ff99b7f3c2" category="sidebar">Cloud Volumes ONTAP 및 Google Cloud 데이터 경계</block>
+  <block id="0be714cf25fa1d25515d5d68e00a2ae6" category="cell">노드당 지원되는 최대 디스크 수</block>
+  <block id="036c0f13232a83b5a2a4fcfa96d1c96c" category="cell">디스크 및 데이터 계층화를 통한 최대 시스템 용량</block>
+  <block id="737b5faca8eda5579c394bf91dd1454f" category="cell">하나의 라이선스당 최대 시스템 용량</block>
+  <block id="a974babe00f0c052b441cca451175945" category="cell">다중 라이선스를 통한 최대 시스템 용량</block>
+  <block id="a11c977a50d5b006ebb4debd257c6e30" category="cell">인터페이스당 최대 사설 IP 주소 수</block>
+  <block id="882732702f8a78ab4772fded685d116c" category="cell">배포 후 남은 IP 주소 수 ^1^</block>
+  <block id="d9971670a4f4005034771a53a0891812" category="cell">관리 LIF가 없는 스토리지 VM의 최대 개수 ^2,3^</block>
+  <block id="0084eaa98f93a12df8d84740fd79db15" category="cell">관리 LIF가 있는 스토리지 VM의 최대 개수 ^2,3^</block>
+  <block id="a97283bd285e3fbad6b13c021da9210a" category="list-text">특정 VM 크기의 단일 노드 및 HA 시스템에 대해 명시된 896 TiB 디스크 기반 제한은 _테스트된_ 제한입니다.</block>
+  <block id="6f2f4f2c62ff5049b59fba11ce404d4f" category="cell">노드당 지원되는 최대 데이터 디스크 수</block>
+  <block id="db0b4cb574e2c8a34b9046c9cf2e5781" category="cell">디스크만으로 구성된 최대 시스템 용량</block>
+  <block id="e3e42a42e85f2fc2ccae6c6ef862421e" category="cell">E8bds_v5</block>
+  <block id="a2589c2f743f001a6db0e737f2873ca2" category="cell">E16bds_v5</block>
+  <block id="73740bf10a390b88d6b358e3a0025725" category="cell">E32bds_v5</block>
+  <block id="3072287f8dc87941e54442e1dabb67e0" category="cell">E48bds_v5</block>
+  <block id="1163f253465d61322f1e20dc75b91f86" category="cell">E64bds_v5</block>
+  <block id="a5056fd24cbcf464044bd24c8792c005" category="cell">E104ids_v5</block>
+  <block id="be90c5f279fdcc160155a59db57bd03f" category="cell">E4ds_v6</block>
+  <block id="ee27853003d60c1010b3b908c3b3c81f" category="cell">E20ds_v6</block>
+  <block id="70812705d20f186ab832777e997d22a2" category="cell">E32ds_v6</block>
+  <block id="ae46a22d035edfa7b7a49e0f19c658b4" category="cell">E48ds_v6</block>
+  <block id="c350c88b9c120f7f1550a8b76637ceab" category="cell">E64ds_v6</block>
+  <block id="e5b886692c1530e384011352b5fa4aef" category="cell">HA 쌍에 지원되는 최대 데이터 디스크 수</block>
 </blocks>
